@@ -1,0 +1,19 @@
+title: page 29 Picture 6
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_29_Picture_6
+
+m1 ||
+s1: +"C. F." c5/1
+s1v2: e4/1
+s2: c3/1
+m2 ||
+s1: e4
+s1v2: "C. F." c4
+s2: c3
+m3 ||
+s1: b4
+s1v2: d4
+s2: "C. F." g3

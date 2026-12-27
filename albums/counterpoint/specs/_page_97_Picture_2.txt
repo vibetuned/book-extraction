@@ -1,0 +1,47 @@
+title: page 97 Picture 2
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_97_Picture_2
+
+m1
+s1: r/2 c5
+s1v2: R
+s2: c4/1
+m2
+s1: b4/4 a4 b4 g4
+s1v2: r/2 d4
+s2: g3
+m3
+s1: c5/2 a4~
+s1v2: c4/4 b3 c4 a3
+s2: a3
+m4 ||
+s1: a4/4 s s/2
+s1v2: d4/2 s
+s2: f3
+m5
+s1: r/4 c4 e4 d4/8 e4
+s1v2: c4/1
+s2: R
+m6
+s1: f4/2 a4~
+s1v2: d4
+s2: r/4 d3 f3 e3/8 f3
+m7 ||
+s1: a4/4 s s/2
+s1v2: b3
+s2: g3/2 s
+m8
+s1: R
+s1v2: c4/1
+s2: r/2 c4~
+m9
+s1: r/2 d5~
+s1v2: g4
+s2: c4/4 b3/8 a3 b3/4 g3
+m10 ||
+s1: d5/4 c5/8 b4 c5/4 a4
+s1v2: e4
+s2: a3/2. c4/4

@@ -1,0 +1,22 @@
+title: page 28 Picture 11
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_28_Picture_11
+
+m1
+s1: g5/1
+s1v2: b4/1
+m2
+s1: d5
+s1v2: g4
+m3 ||
+s1: e5
+s1v2: c5
+m4
+s1: e5
+s1v2: c5
+m5 ||
+s1: c5
+s1v2: c4

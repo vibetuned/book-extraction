@@ -1,0 +1,39 @@
+title: page 56 Figure 2
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_56_Figure_2
+
+m1
+s1: b4/1
+s1v2: d4/1
+s2: g3/4 f3 g3 g2
+m2 ||
+s1: c5
+s1v2: c4
+s2: c3/1
+m3
+s1: b4/4 c5 a4 b4
+s1v2: f4
+s2: +"C.F." d3
+m4 ||
+s1: c5/1
+s1v2: e4
+s2: c3
+m5
+s1: f5
+s1v2: f4/4 g4 a4 b4
+s2: d3
+m6 ||
+s1: e5
+s1v2: c5/1
+s2: c3
+m7
+s1: b4
+s1v2: f4/4 e4 f4 d4
+s2: d3
+m8 ||
+s1: c5
+s1v2: e4/1
+s2: c3

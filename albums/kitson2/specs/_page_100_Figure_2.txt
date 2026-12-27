@@ -1,0 +1,67 @@
+title: page 100 Figure 2
+key: 1s
+meter: 3/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_100_Figure_2
+
+m1
+s1: g4/4 d5 c5
+s1v2: g4/2.~
+s2: d4/2 g3/8 a3
+s2v2: b2/2 e3/4
+m2
+s1: b4/4 d5 f#5
+s1v2: g4/2 a4/4
+s2: b3/8 c4 b3/4 d4~
+s2v2: d3/2 c3/4
+m3
+s1: g5/4 e5 d5/8 ?{e: the slur begins between d5 and c5; read from c5} c5(
+s1v2: g4/4 c5 a4
+s2: d4/4 g4 f#4
+s2v2: b2/4 c3 d3
+m4
+s1: c5/4 b4) a4(
+s1v2: g4/2 f#4/8 e4
+s2: g4/4 d4 c4
+s2v2: g2/2 a2/4
+m5
+s1: f#4/2) g4/4
+s1v2: e4/4 d#4 e4
+s2: b3/2 b3/8 c#4
+s2v2: b2/2 e3/4
+m6
+s1: a4/8 b4 a4/4 e5~
+s1v2: g4/4 f#4 f#4
+s2: d4/2 a3/4
+s2v2: d3/2 c3/4
+m7
+s1: =[ e5/8 d5 ]= =[ d5 c5 ]= =[ b4 a4 ]=
+s1v2: g#4/4 a4 f#4
+s2: b3/4 e4 d4~
+s2v2: b2/4 c3 d3
+m8
+s1: b4/8 c5 d5/2~
+s1v2: g4/2 e4/8 f#4
+s2: d4/8 c4 b3/4 c4
+s2v2: g2/2 a2/4
+m9
+s1: d5/2 c5/4
+s1v2: g4/8 a4 g4/4 g4
+s2: d4/2 g3/8 c4
+s2v2: b2/2 e3/4
+m10
+s1: d5/8 e5 fn5/4 e5
+s1v2: fn4/4 d4 e4/8 f#4
+s2: a3/4. b3/8 =[ c4 a3 ]=
+s2v2: d3/2 c3/4
+m11
+s1: =[ d5/8 b4 ]= =[ a4 g4 ]= f#4/4
+s1v2: g4/4 e4 d4/8 c4
+s2: d4/4 c4/8 b3 a3/4
+s2v2: b2/4 c3 d3
+m12 ||
+s1: g4/2.
+s1v2: b3/2.
+s2: g3/2.
+s2v2: g2/2.

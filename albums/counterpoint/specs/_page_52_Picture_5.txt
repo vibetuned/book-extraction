@@ -1,0 +1,10 @@
+title: page 52 Picture 5
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_52_Picture_5
+
+m1 ||
+s1: +"Key C." e5/4 +"×" f5 g5 e5
+s1v2: "III" <e4 g4 b4>/1

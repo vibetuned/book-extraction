@@ -1,0 +1,28 @@
+title: page 67 Picture 4
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_67_Picture_4
+
+m1
+s1: f5/2^tiein e5\line)a~
+s1v2: "(a)" a4/1\line(a
+s1v3: c5/1
+m2
+s1: e5 d5\line)b~
+s1v2: g4\line(b
+s1v3: b4
+m3 ||
+s1: d5 c5\line)c
+s1v2: f4\line(c
+s1v3: a4
+m4
+s1: c5/1\line(d
+s1v2: "(b)" e4/2 f4\line)d~
+m5
+s1: d5\line(e
+s1v2: f4 g4\line)e~
+m6 ||
+s1: e5\line(f
+s1v2: g4 a4\line)f

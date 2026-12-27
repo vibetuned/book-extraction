@@ -1,0 +1,121 @@
+# Boundary table for Schoenberg — Harmonielehre, 3rd ed. (IMSLP90983).
+# Line numbers refer to harmonielehre-clean.md (postprocess.py output with
+# margin_numbers and harmonielehre-fixups.txt). Built by comparing the OCR'd
+# headings against the book's Inhaltsverzeichnis; chapter 7's heading was
+# OCR'd as plain text (line 1364), hence the reconstructed title here.
+
+source = "books/IMSLP90983-PMLP186880-Schoenberg_-_Harmonielehre_(3rd_ed.).pdf"
+margin_numbers = true
+src = "work/harmonielehre/harmonielehre-clean.md"
+out = "output/harmonielehre"
+img_src = "work/harmonielehre/marker/IMSLP90983-PMLP186880-Schoenberg_-_Harmonielehre_(3rd_ed.)"
+registers = ["18-sachregister.md", "19-namenregister.md"]
+
+[heading_fixes]
+"NEBENDREI-KLÄNGE" = "NEBENDREIKLÄNGE"
+"NEBEN-DREIKLÄNGE" = "NEBENDREIKLÄNGE"
+"SEXT-AKKORDEN" = "SEXTAKKORDEN"
+"KIRCHEN-TONARTEN" = "KIRCHENTONARTEN"
+"DARSTEL-LUNGEN" = "DARSTELLUNGEN"
+"ZUSAMMENHÄN-GENDEN" = "ZUSAMMENHÄNGENDEN"
+"MEHR-TÖNIGER" = "MEHRTÖNIGER"
+
+[[chapters]]
+start = 1
+file = "00-vorwort-und-inhalt.md"
+# no title: the title page's own heading is kept
+
+[[chapters]]
+start = 151
+file = "01-theorie-oder-darstellungssystem.md"
+title = "Theorie oder Darstellungssystem?"
+
+[[chapters]]
+start = 193
+file = "02-die-methode-der-harmonielehre.md"
+title = "Die Methode der Harmonielehre"
+
+[[chapters]]
+start = 227
+file = "03-konsonanz-und-dissonanz.md"
+title = "Konsonanz und Dissonanz"
+
+[[chapters]]
+start = 257
+file = "04-die-durtonart-und-die-leitereigenen-akkorde.md"
+title = "Die Durtonart und die leitereigenen Akkorde"
+
+[[chapters]]
+start = 1128
+file = "05-die-molltonart.md"
+title = "Die Molltonart"
+
+[[chapters]]
+start = 1309
+file = "06-verbindung-von-akkorden-ohne-harmonisches-band.md"
+title = "Verbindung von Akkorden, die kein harmonisches Band haben"
+
+[[chapters]]
+start = 1364
+file = "07-einige-anweisungen-schluesse-und-kadenzen.md"
+title = "Einige Anweisungen zur Erzielung günstiger Folgen; über melodische Führung der beiden Außenstimmen. Dann über Schlüsse, Kadenzen, Trugschlüsse und den ⁴₆-Akkord in der Kadenz"
+
+[[chapters]]
+start = 1711
+file = "08-freiere-behandlung-der-vii-stufe.md"
+title = "Freiere Behandlung der VII. Stufe in Dur und Moll"
+
+[[chapters]]
+start = 1756
+file = "09-modulation.md"
+title = "Modulation"
+
+[[chapters]]
+start = 1982
+file = "10-nebendominanten-und-leiterfremde-akkorde.md"
+title = "Nebendominanten und andere aus den Kirchentonarten übernommene leiterfremde Akkorde"
+
+[[chapters]]
+start = 2314
+file = "11-fortsetzung-der-modulationen.md"
+title = "Fortsetzung der Modulationen"
+
+[[chapters]]
+start = 2577
+file = "12-an-den-grenzen-der-tonart.md"
+title = "An den Grenzen der Tonart"
+
+[[chapters]]
+start = 2830
+file = "13-modulation-in-fernere-quintenzirkel.md"
+title = "Modulation in den II., V. und VI. Quintenzirkel, in den VII. und VIII. und auch in näherliegende Quintenzirkel durch Zerlegung des Weges und durch Zwischentonarten"
+
+[[chapters]]
+start = 3133
+file = "14-harmoniefremde-toene.md"
+title = "\"Harmoniefremde\" Töne"
+
+[[chapters]]
+start = 3555
+file = "15-einige-nachtraege-und-schematische-darstellungen.md"
+title = "Einige Nachträge und schematische Darstellungen, die das System ergänzen"
+
+[[chapters]]
+start = 3893
+file = "16-die-ganztonskala.md"
+title = "Die Ganztonskala und die damit zusammenhängenden fünf- und sechsstimmigen Akkorde"
+
+[[chapters]]
+start = 4118
+file = "17-aesthetische-bewertung-mehrtoeniger-klaenge.md"
+title = "Ästhetische Bewertung sechs- und mehrtöniger Klänge"
+
+[[chapters]]
+start = 4208
+file = "18-sachregister.md"
+title = "Sachregister"
+
+[[chapters]]
+start = 4542
+file = "19-namenregister.md"
+title = "Namenregister"

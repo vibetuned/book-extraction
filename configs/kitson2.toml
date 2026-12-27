@@ -1,0 +1,76 @@
+# Boundary table for Kitson — Elementary Harmony, Part II (IMSLP513228).
+# Line numbers refer to work/kitson2/kitson2-clean.md, compared against the
+# book's CONTENTS (scan p. 9). Clean mapping: all 9 chapters present once.
+# Only quirk: the scan ends with library back-matter (blank pages, catalog
+# card, "do not remove cards" pocket, shelf barcode) — skipped after the
+# printer's imprint at line 1431.
+
+source = "books/IMSLP513228-PMLP831794-Kitson_-_Elementary_Harmony_2.pdf"
+src = "work/kitson2/kitson2-clean.md"
+out = "output/kitson2"
+img_src = "work/kitson2/marker/IMSLP513228-PMLP831794-Kitson_-_Elementary_Harmony_2"
+
+[[chapters]]
+start = 1
+file = "00-title.md"
+
+[[chapters]]
+start = 36
+file = "01-preface.md"
+title = "Preface"
+
+[[chapters]]
+start = 46
+file = "02-contents.md"
+title = "Contents"
+
+[[chapters]]
+start = 71
+file = "03-ch01-diatonic-chords-of-the-seventh.md"
+title = "Chapter I — Diatonic Chords of the Seventh"
+
+[[chapters]]
+start = 182
+file = "04-ch02-particular-uses-of-diatonic-sevenths.md"
+title = "Chapter II — Particular Uses of some Diatonic Sevenths"
+
+[[chapters]]
+start = 279
+file = "05-ch03-changing-notes-anticipations-chromatic-passing-notes.md"
+title = "Chapter III — Changing Notes, Anticipations, and Chromatic Passing Notes"
+
+[[chapters]]
+start = 401
+file = "06-ch04-elementary-modulation-a.md"
+title = "Chapter IV — Elementary Modulation (a)"
+
+[[chapters]]
+start = 596
+file = "07-ch05-elementary-modulation-b.md"
+title = "Chapter V — Elementary Modulation (b)"
+
+[[chapters]]
+start = 682
+file = "08-ch06-suspensions.md"
+title = "Chapter VI — Suspensions"
+
+[[chapters]]
+start = 825
+file = "09-ch07-chord-of-the-dominant-ninth.md"
+title = "Chapter VII — The Chord of the Dominant Ninth"
+
+[[chapters]]
+start = 940
+file = "10-ch08-the-dominant-thirteenth.md"
+title = "Chapter VIII — The Dominant Thirteenth"
+
+[[chapters]]
+start = 1106
+end = 1431
+file = "11-ch09-additional-exercises.md"
+title = "Chapter IX — Additional Exercises"
+
+[[chapters]]
+start = 1432
+skip = true
+note = "library back-matter (blank scans, catalog card, shelf barcode)"

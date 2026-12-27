@@ -1,0 +1,39 @@
+title: page 36 Figure 10
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_36_Figure_10
+
+m1
+s1: b4/2 +"1" d5
+s1v2: "3" g4/1
+s1v3: s/2 "5" s
+m2 ||
+s1: c5 s
+s1v2: "6" e4
+s1v3: s/1
+m3
+s1: d5 +"2" e5
+s1v2: "5" g4
+s1v3: s/2 "6" s
+m4 ||
+s1: f5 s
+s1v2: "6" a4
+s1v3: s/1
+m5
+s1: d5 +"3" e5
+s1v2: "5" g4
+s1v3: s/2 "6" s
+m6 ||
+s1: c5 s
+s1v2: "3" a4
+s1v3: s/1
+m7
+s1: e5 +"4" d5
+s1v2: "6" g4
+s1v3: s/2 "5" s
+m8 ||
+s1: f5 s
+s1v2: "6" a4
+s1v3: s/1

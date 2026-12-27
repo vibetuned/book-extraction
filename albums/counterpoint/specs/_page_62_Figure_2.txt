@@ -1,0 +1,37 @@
+title: page 62 Figure 2
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_62_Figure_2
+
+m1
+s1: +"(d)" a4/1
+s2: r/4 a3 s/2
+m2
+s1: b4
+s2: "6" g#3/4 s s/2
+m3
+s1: c5
+s2: a3/4 s s/2
+m4
+s1: d5
+s2: "6" f3/4 s s/2
+m5
+s1: b4
+s2: "♯" e3/4 s s/2
+m6
+s1: e5
+s2: "6" c3/4 s s/2
+m7
+s1: d5
+s2: "6" f3/4 s s/2
+m8
+s1: c5
+s2: a3/4 s s/2
+m9
+s1: b4
+s2: "6" g#3/4 s s/2
+m10 ||
+s1: a4
+s2: a3/1

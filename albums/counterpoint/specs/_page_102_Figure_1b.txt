@@ -1,0 +1,73 @@
+title: page 102 Figure 1b
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_102_Figure_1b
+
+m1
+s1: c5/1
+m2
+s1: b4
+m3
+s1: c5
+m4
+s1: e5
+m5
+s1: f5
+m6
+s1: d5
+m7
+s1: e5
+m8
+s1: d5
+m9 ||
+s1: c5
+m10 key=2f
+s1: f4/1
+m11
+s1: bb4
+m12
+s1: c5
+m13
+s1: d5
+m14
+s1: bb4
+m15
+s1: eb5
+m16
+s1: c5
+m17
+s1: f5
+m18
+s1: d5
+m19
+s1: eb5
+m20
+s1: c5
+m21 ||
+s1: bb4
+m22 key=1s
+s1: g4/1
+m23
+s1: a4
+m24
+s1: b4
+m25
+s1: d5
+m26
+s1: e5
+m27
+s1: c5
+m28
+s1: g5
+m29
+s1: g4
+m30
+s1: c5
+m31
+s1: b4
+m32
+s1: a4
+m33 ||
+s1: g4

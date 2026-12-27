@@ -1,0 +1,31 @@
+title: page 38 Figure 7
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_38_Figure_7
+
+m1
+s1: e5/2 c5
+s1v2: c4/1
+m2 ||
+s1: b4 d5
+s1v2: "good" d4
+m3
+s1: e5 c5
+s1v2: c4
+m4 ||
+s1: f5 d5
+s1v2: "weak" d4
+m5
+s1: c5 e5
+s1v2: a4
+m6 ||
+s1: g5 d5
+s1v2: "good" g4
+m7
+s1: c5 e5
+s1v2: a4
+m8 ||
+s1: b4 d5
+s1v2: "weak" g4

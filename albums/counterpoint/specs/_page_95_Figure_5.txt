@@ -1,0 +1,25 @@
+title: page 95 Figure 5
+key: 1s
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_95_Figure_5
+
+m1 ||
+s1: a4/2^tiein g4
+s2: "9/5/3 8/-/-" g2/1
+m2 ||
+s1: a4^tiein g4
+s2: "7/3 6/-" b2
+m3 ||
+s1: c5^tiein b4
+s2: "4/5 3/-" g2
+m4 ||
+s1: d5/1
+s2: "5/2" c3/2^tiein "-/-" b2
+m5 ||
+s1: b4
+s2: "4/2" a2^tiein "-/-" g2
+m6 ||
+s1: d5
+s2: "4/2" c3^tiein "6" b2

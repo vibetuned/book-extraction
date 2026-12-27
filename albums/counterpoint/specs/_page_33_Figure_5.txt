@@ -1,0 +1,50 @@
+title: page 33 Figure 5
+footnote: Note values halved: the print has 2/1 and 3/1.
+key: 3f
+meter: 2/2
+clefs: F4
+gap: d: written in halved note values: the print has 2/1 and 3/1
+# crops: _page_33_Figure_5
+
+m1
+s1: +"(1)" eb3/2 f3
+m2
+s1: g3 eb3
+m3
+s1: f3 ab3
+m4
+s1: bb3 bb2
+m5
+s1: c3 eb3
+m6
+s1: f3 g3
+m7
+s1: ab3 f3
+m8 ||
+s1: eb3/1
+m9 key=0 short=1/2
+s1: r/2 +"(2)" g3
+m10
+s1: c3 f3
+m11
+s1: d3 g3
+m12
+s1: e3 f3
+m13
+s1: g3 f3
+m14
+s1: e3 f3
+m15
+s1: d3 e3
+m16
+s1: f3 d3
+m17 short=1/2 ||
+s1: c3 r
+m18 key=2f meter=3/2
+s1: +"(3)" bb2 d3 eb3
+m19
+s1: f3 g3 eb3
+m20
+s1: d3 eb3 c3
+m21 ||
+s1: bb2/1.

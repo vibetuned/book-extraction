@@ -1,0 +1,42 @@
+title: page 45 Figure 1
+footnote: Note values halved: the print has 2/1.
+key: 2s
+meter: 2/2
+clefs: G2 F4
+gap: d: written in halved note values: the print has 2/1
+gap: a: the extra third part is printed as black heads without stems; each lasts as long as the note of the C. F.
+gap: a: a wavy line divides each bar between its semibreves
+# crops: _page_45_Figure_1
+
+m1 short=1/2
+s1: r/2 +"C. F." b4
+s1v2: r/2 b3
+s2: r/2 r/4 b2
+m2
+s1: a#4 c#5
+s1v2: c#4 a#3
+s2: f#3 g3 f#3 e3
+m3
+s1: b4 d5
+s1v2: b3 f#4
+s2: d3 c#3 b2 b3
+m4
+s1: e5 c#5
+s1v2: b4 g4
+s2: g3 f#3 e3 d3
+m5
+s1: a#4 c#5
+s1v2: e4 f#4
+s2: c#3 b2 a#2 f#3
+m6
+s1: f#5 d5
+s1v2: f#4 b4
+s2: d3 c#3 b2 b3
+m7
+s1: e5 c#5
+s1v2: b4 f#4
+s2: g3 e3 f#3 a#3
+m8 short=1/2 ||
+s1: b4 r
+s1v2: d4 r
+s2: b3/2 r

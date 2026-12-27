@@ -1,0 +1,32 @@
+title: page 26 Figure 5
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+gap: a: the second voice is printed as black heads without stems: the third part that would complete the chord
+# crops: _page_26_Figure_5
+
+m1
+s1: "weak" <d4 a4>/1
+s1v2: f4/1
+m2 ||
+s1: +"(1)" <c4 c5>
+s1v2: <e4 g4>
+m3
+s1: "6" <d4 b4>
+s1v2: f4
+m4 ||
+s1: "good" <c4 c5>
+s1v2: e4
+m5
+s1: "weak" <e4 b4>
+s1v2: s
+m6 ||
+s1: <d4 d5>
+s1v2: s
+m7
+s1: "6" <e4 c5>
+s1v2: s
+m8 ||
+s1: "good" <d4 f5>
+s1v2: s

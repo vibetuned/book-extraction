@@ -1,0 +1,55 @@
+title: page 22 Figure 4
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_22_Figure_4
+
+m1
+s1: +"Aeolian Mode." a4/1
+s1v2: c4/1
+s2: a2/1
+m2
+s1: g4
+s1v2: d4
+s2: b2
+m3
+s1: e4
+s1v2: c4
+s2: c3
+m4
+s1: c5
+s1v2: e4
+s2: a2
+m5
+s1: b4
+s1v2: g4
+s2: g2
+m6
+s1: e5
+s1v2: e4
+s2: g3
+m7
+s1: d5
+s1v2: a4
+s2: f3
+m8
+s1: c5
+s1v2: g4
+s2: e3
+m9
+s1: a4
+s1v2: c4
+s2: f3
+m10
+s1: b4
+s1v2: d4
+s2: d3
+m11
+s1: g#4
+s1v2: b3
+s2: e3
+m12 ||
+s1: a4
+s1v2: a3
+s2: a2

@@ -1,0 +1,46 @@
+title: page 55 Figure 6
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_55_Figure_6
+
+m1
+s1: f4/4 g4 a4 b4
+s1v2: d4/1
+m2 ||
+s1: c5/1
+s1v2: c4
+m3
+s1: b4/4 c5 a4 b4
+s1v2: d4
+m4 ||
+s1: c5/1
+s1v2: c4
+m5
+s1: d5/4 c5 a4 b4
+s1v2: d4
+m6 ||
+s1: c5/1
+s1v2: c4
+m7
+s1: d5
+s1v2: b4/4 g4 a4 b4
+m8 ||
+s1: c5
+s1v2: c5/1
+m9
+s1: d5
+s1v2: g4/4 a4 g4 b4
+m10 ||
+s1: c5
+s1v2: c5/1
+m11
+s1: e5
+s1v2: s/4 c4 d4 e4
+m12
+s1: d5
+s1v2: "(1)" f4 g4 a4 b4
+m13 ||
+s1: c5
+s1v2: c5/1

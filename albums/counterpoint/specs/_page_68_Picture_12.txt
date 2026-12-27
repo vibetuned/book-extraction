@@ -1,0 +1,23 @@
+title: page 68 Picture 12
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_68_Picture_12
+
+m1
+s1: g4/1
+s1v2: e4/1
+s2: c3/2 c4~
+m2 ||
+s1: a4
+s1v2: e4
+s2: c4 a3
+m3
+s1: a4
+s1v2: e4
+s2: c3 c4~
+m4 ||
+s1: +"(1)" g4
+s1v2: d4
+s2: c4 b3

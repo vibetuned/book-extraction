@@ -1,0 +1,11 @@
+title: page 82 Picture 7
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_82_Picture_7
+
+m1 ?{a: a small bracket joins the two upper parts on the third crotchet} ||
+s1: g4/2 c5
+s1v2: e4/4 g4 f4 e4
+s2: c3/1

@@ -1,0 +1,24 @@
+title: page 21 Picture 5
+key: 3f
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+gap: c: one note to a bar; the print has no barlines before the last
+# crops: _page_21_Picture_5
+
+m1
+s1: c4/1
+m2
+s1: d4
+m3
+s1: eb4
+m4
+s1: f4
+m5
+s1: g4
+m6
+s1: ab4
+m7
+s1: bn4
+m8 ||
+s1: c5

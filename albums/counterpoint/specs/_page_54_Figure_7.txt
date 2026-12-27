@@ -1,0 +1,25 @@
+title: page 54 Figure 7
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_54_Figure_7
+
+m1 ||
+s1: g4/1
+s2: c4/4 "weak" g3 b3 a3
+m2 ||
+s1: g4
+s2: c4 "good" g3 e3 f3
+m3
+s1: e5
+s2: c4 b3 "weak" c4 g3
+m4 ||
+s1: d5
+s2: b3 s s/2
+m5
+s1: e5
+s2: c4/4 b3 "good" c4 g3
+m6 ||
+s1: d5
+s2: f3 s s/2

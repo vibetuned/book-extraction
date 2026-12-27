@@ -1,0 +1,690 @@
+# Counterpoint for Beginners: where the OCR misread the print, and pictures it cut wrongly.
+# Every entry was compared with the scan. `page` is the index of the page in the PDF, from 0.
+# See src/book_extraction/text/corrections.py and recut.py.
+
+[[correct]]
+page = 10
+was = """
+| Introduct | ORY NOTE           | •     | •      | •   | •      |    | 9   |
+|-----------|--------------------|-------|--------|-----|--------|----|-----|
+| Chapter I | First Species .    | •     | •      | •   | •      |    | 13  |
+| II        | Second Species     | •     |        |     | -      | •  | 33  |
+| III       | Third Species.     |       |        | •   |        |    | 45  |
+| IV        | Fourth Species     | •     |        | •   |        |    | 61  |
+| v         | Fifth Species .    |       | •      |     | •      | •  | 70  |
+| VI        | Two Parts in Fiftl | h Sj  | pecies | aga | inst t | he |     |
+|           | Canto Fermo        |       | •      |     | •      |    | 78  |
+| VII       | Counterpoint in T  | riple | e Tim  | ıe. |        | •  | 102 |
+| VIII      | Applied Technique  | e.    | •      |     |        | •  | 107 |"""
+now = """
+|      |                                                   | page |
+|------|---------------------------------------------------|------|
+|      | INTRODUCTORY NOTE                                 | 9    |
+| I    | First Species                                     | 13   |
+| II   | Second Species                                    | 33   |
+| III  | Third Species                                     | 45   |
+| IV   | Fourth Species                                    | 61   |
+| V    | Fifth Species                                     | 70   |
+| VI   | Two Parts in Fifth Species against the Canto Fermo | 78   |
+| VII  | Counterpoint in Triple Time                       | 102  |
+| VIII | Applied Technique                                 | 107  |"""
+
+[[correct]]
+page = 12
+was = 'that is to say. free.'
+now = 'that is to say, free.'
+
+[[correct]]
+page = 12
+was = """
+harmony up to
+
+diatonic sevenths"""
+now = 'harmony up to diatonic sevenths'
+
+[[correct]]
+page = 13
+was = """
+are a salient
+
+feature."""
+now = 'are a salient feature.'
+
+[[correct]]
+page = 14
+was = """
+then obviously he
+
+must study"""
+now = 'then obviously he must study'
+
+[[correct]]
+page = 16
+was = 'r. In all purely'
+now = '1. In all purely'
+
+[[correct]]
+page = 19
+was = """
+leaps in the same
+
+direction may form"""
+now = 'leaps in the same direction may form'
+
+[[correct]]
+page = 20
+was = 'C-A can only imply CEG;'
+now = 'C-A can only imply CEA;'
+
+[[correct]]
+page = 21
+was = 'Ib, IIIa, IIIb, [IIIa, IIIb]'
+now = 'Ib, IIa, IIb, [IIIa, IIIb]'
+
+[[correct]]
+page = 22
+was = 'with Ft and Gt, except that Gt is used at the Cadence, and Ct in'
+now = 'with F♮ and G♮, except that G♯ is used at the Cadence, and C♯ in'
+
+[[correct]]
+page = 22
+was = 'The Bb is used to avoid the augmented second from Bb to Ab.'
+now = 'The B♭ is used to avoid the augmented second from B♮ to A♭.'
+
+[[correct]]
+page = 22
+was = 'Bb can be harmonized as'
+now = 'B♭ can be harmonized as'
+
+[[correct]]
+page = 22
+was = 'normal V ( G  $B \ D$ ):'
+now = 'normal V (G B♮ D):'
+
+[[correct]]
+page = 23
+was = """
+At can be the root of A C Et (first inversion only). At can be the third of F A C.
+At can be the fifth of D F A."""
+now = """
+- A♮ can be the root of A C E♭ (first inversion only).
+- A♮ can be the third of F A C.
+- A♮ can be the fifth of D F A."""
+
+[[correct]]
+page = 23
+was = 'harmonized as §. ACED cannot be used, as ED does not'
+now = 'harmonized as $\frac{6}{3}$. A C E♮ cannot be used, as E♮ does not'
+
+[[correct]]
+page = 24
+was = '# (a) Major Key (C).'
+now = '#### (α) Major Key (C).'
+
+[[correct]]
+page = 24
+was = '#### (B) Minor Key'
+now = '#### (β) Minor Key'
+
+[[correct]]
+page = 25
+was = 'the fifth  $\S$ . The seventh'
+now = 'the fifth $\frac{5}{3}$. The seventh'
+
+[[correct]]
+page = 25
+was = 'A 5 on D is much better'
+now = 'A $\frac{5}{3}$ on D is much better'
+
+[[correct]]
+page = 27
+was = 'II. Diatonic modulation'
+now = '11. Diatonic modulation'
+
+[[correct]]
+page = 27
+was = 'as indicating 1, and group'
+now = 'as indicating $\frac{1}{1}$, and group'
+
+[[correct]]
+page = 27
+was = '(-= strong accent;  $\circ=$  weak accent)'
+now = '(– = strong accent; ∪ = weak accent)'
+
+[[correct]]
+page = 28
+was = 'the accentuation  $- \cup$  and  $\cup -$ .'
+now = 'the accentuation – ∪ and ∪ –.'
+
+[[correct]]
+page = 28
+was = 'repeated  $\circ$  to -.'
+now = 'repeated ∪ to –.'
+
+[[correct]]
+page = 29
+was = 'must be a  $\S$  on the dominant, or  $\S$  on the Leading'
+now = 'must be a $\frac{5}{3}$ on the dominant, or $\frac{6}{3}$ on the Leading'
+
+[[correct]]
+page = 40
+was = '- II. Note.'
+now = '- 11. Note.'
+
+[[correct]]
+page = 41
+was = 'to our ears G# is essential.'
+now = 'to our ears G♯ is essential.'
+
+[[correct]]
+page = 41
+was = 'for an F# at (2)'
+now = 'for an F♯ at (2)'
+
+[[correct]]
+page = 43
+was = '![](_page_43_Figure_7.jpeg)'
+now = '#### EXAMPLES (Extra third part in black notes).'
+
+[[correct]]
+page = 48
+was = 'I. EXCEPT in the first'
+now = '1. EXCEPT in the first'
+
+[[correct]]
+page = 48
+was = 'as representing \(^2\_2\).'
+now = 'as representing $\frac{2}{2}$.'
+
+[[correct]]
+page = 54
+was = 'arpeggio <sup>6</sup> may be used'
+now = 'arpeggio $\frac{6}{4}$ may be used'
+
+[[correct]]
+page = 55
+was = 'being in 2 time.'
+now = 'being in $\frac{2}{2}$ time.'
+
+[[correct]]
+page = 55
+was = '<sup>&</sup>lt;sup>1</sup> Only as'
+now = '<sup>1</sup> Only as'
+
+[[correct]]
+page = 56
+was = 'First Species in bar I will'
+now = 'First Species in bar 1 will'
+
+[[correct]]
+page = 65
+was = '\(^4\_6 \)\frac{3}{6} is not used.'
+now = '$\begin{smallmatrix} 4 & 3 \\ 6 & - \end{smallmatrix}$ is not used.'
+
+[[correct]]
+page = 65
+was = '98 is good.'
+now = '9 8 is good.'
+
+[[correct]]
+page = 68
+was = """
+its resolution in the
+
+middle part, except"""
+now = 'its resolution in the middle part, except'
+
+[[correct]]
+page = 76
+was = 'II. The Cadence.'
+now = '11. The Cadence.'
+
+[[correct]]
+page = 81
+was = """
+  - 4- Consider first the simplest case, one part moving in
+
+# TWO PARTS IN FIFTH SPECIES AGAINST C.F. 79 crotchets, and"""
+now = '- 4. Consider first the simplest case, one part moving in crotchets, and'
+
+[[correct]]
+page = 84
+was = """
+# TWO PARTS IN FIFTH SPECIES AGAINST C.F. 82
+
+"""
+now = ''
+
+[[correct]]
+page = 86
+was = """
+where one note is essential and the other
+
+# TWO PARTS IN FIFTH SPECIES AGAINST C.F. 83
+
+unessential, the"""
+now = 'where one note is essential and the other unessential, the'
+
+[[correct]]
+page = 90
+was = """
+# TWO PARTS IN FIFTH SPECIES AGAINST C.F. 87
+
+"""
+now = ''
+
+[[correct]]
+page = 92
+was = """
+# TWO PARTS IN FIFTH SPECIES AGAINST C.F. 89
+
+"""
+now = ''
+
+[[correct]]
+page = 93
+was = 'accompanies it  $\binom{5}{3}$  or  $\binom{6}{3}$ .'
+now = 'accompanies it ($\frac{5}{3}$ or $\frac{6}{3}$).'
+
+[[correct]]
+page = 94
+was = """
+# TWO PARTS IN FIFTH SPECIES AGAINST C.F. or
+
+"""
+now = ''
+
+[[correct]]
+page = 94
+was = '(e) 76 may be accompanied by 56.'
+now = '(e) 7 6 may be accompanied by 5 6.'
+
+[[correct]]
+page = 96
+was = """
+# TWO PARTS IN FIFTH SPECIES AGAINST C.F. 93
+
+"""
+now = ''
+
+[[correct]]
+page = 98
+was = 'TWO PARTS IN FIFTH SPECIES AGAINST C.F. 95 and get rid'
+now = 'and get rid'
+
+[[correct]]
+page = 100
+was = """
+## TWO PARTS IN FIFTH SPECIES AGAINST C.F. 97
+
+"""
+now = ''
+
+[[correct]]
+page = 102
+was = """
+## TWO PARTS IN FIFTH SPECIES AGAINST C.F. oo
+
+![](_page_102_Figure_1.jpeg)"""
+now = """
+![](_page_102_Figure_1.jpeg)
+
+(2) Add Alto and Bass, both in Fifth Species.
+
+![](_page_102_Figure_1b.jpeg)"""
+
+[[correct]]
+page = 104
+was = """
+#### TWO PARTS IN FIFTH SPECIES AGAINST C.F. 101
+
+"""
+now = ''
+
+[[correct]]
+page = 105
+was = 'The time is of course 3.'
+now = 'The time is of course $\frac{3}{2}$.'
+
+[[correct]]
+page = 105
+was = """
+
+Third Species.
+
+(a) The time"""
+now = """
+
+### Third Species.
+
+(a) The time"""
+
+[[correct]]
+page = 106
+was = """
+should be concords. Fourth Species.
+
+It has"""
+now = """
+should be concords.
+
+### Fourth Species.
+
+It has"""
+
+[[correct]]
+page = 107
+was = 'the rhythm . . . . . . . . . . . should'
+now = 'the rhythm 𝅗𝅥. ♩ ♩ ♩ should'
+
+[[correct]]
+page = 107
+was = """
+![](_page_107_Picture_5.jpeg)
+
+"""
+now = ''
+
+[[correct]]
+page = 108
+was = """
+# COUNTERPOINT IN TRIPLE TIME
+
+![]("""
+now = '![]('
+
+# headings: one lost its rank, two the OCR did not read (a second reading with another engine has them)
+[[correct]]
+page = 57
+was = "\n\nEXAMPLES\n\n"
+now = "\n\n#### EXAMPLES\n\n"
+
+[[correct]]
+page = 98
+was = "These procedures should be included in florid parts."
+now = "These procedures should be included in florid parts.\n\n#### EXAMPLES"
+
+[[correct]]
+page = 107
+was = "should be rarely employed in two parts."
+now = "should be rarely employed in two parts.\n\n#### EXAMPLES"
+
+# Frames in pixels of the page at 192 dpi: left, top, right, bottom. Most only drop the half line of
+# prose or the running head that the OCR cut into; 54, 70, 83, 105 and 107 had lost notes or staves.
+[[recut]]
+figure = "_page_20_Figure_5"
+box = [85, 485, 838, 807]
+
+[[recut]]
+figure = "_page_21_Figure_3"
+box = [95, 437, 814, 703]
+
+[[recut]]
+figure = "_page_22_Figure_4"
+box = [137, 330, 793, 707]
+
+[[recut]]
+figure = "_page_23_Figure_1"
+box = [79, 127, 844, 567]
+
+[[recut]]
+figure = "_page_23_Picture_3"
+box = [76, 657, 840, 755]
+
+[[recut]]
+figure = "_page_28_Figure_2"
+box = [76, 134, 855, 244]
+
+[[recut]]
+figure = "_page_29_Picture_6"
+box = [281, 323, 642, 548]
+
+[[recut]]
+figure = "_page_30_Figure_6"
+box = [89, 418, 834, 1287]
+
+[[recut]]
+figure = "_page_31_Figure_2"
+box = [91, 163, 832, 788]
+
+[[recut]]
+figure = "_page_31_Figure_4"
+box = [90, 862, 840, 1288]
+
+[[recut]]
+figure = "_page_32_Figure_4"
+box = [92, 402, 831, 1282]
+
+[[recut]]
+figure = "_page_33_Figure_2"
+box = [91, 199, 832, 671]
+
+[[recut]]
+figure = "_page_33_Figure_5"
+box = [87, 809, 836, 1291]
+
+[[recut]]
+figure = "_page_34_Figure_2"
+box = [86, 125, 833, 829]
+
+[[recut]]
+figure = "_page_35_Figure_0"
+box = [57, 129, 866, 1183]
+
+[[recut]]
+figure = "_page_37_Picture_4"
+box = [228, 405, 698, 624]
+
+[[recut]]
+figure = "_page_38_Figure_7"
+box = [119, 619, 811, 871]
+
+[[recut]]
+figure = "_page_40_Picture_4"
+box = [148, 240, 768, 340]
+
+[[recut]]
+figure = "_page_41_Picture_6"
+box = [103, 514, 827, 766]
+
+[[recut]]
+figure = "_page_44_Figure_0"
+box = [57, 130, 862, 1306]
+
+[[recut]]
+figure = "_page_45_Figure_1"
+box = [70, 124, 850, 608]
+
+[[recut]]
+figure = "_page_46_Figure_2"
+box = [88, 123, 831, 1287]
+
+[[recut]]
+figure = "_page_52_Picture_7"
+box = [121, 610, 809, 944]
+
+[[recut]]
+figure = "_page_53_Picture_3"
+box = [90, 198, 830, 291]
+
+[[recut]]
+figure = "_page_53_Figure_12"
+box = [96, 736, 827, 940]
+
+[[recut]]
+figure = "_page_54_Picture_3"
+box = [114, 164, 809, 374]
+
+[[recut]]
+figure = "_page_54_Figure_7"
+box = [65, 785, 851, 1186]
+
+[[recut]]
+figure = "_page_55_Figure_6"
+box = [90, 594, 833, 930]
+
+[[recut]]
+figure = "_page_56_Figure_2"
+box = [75, 123, 841, 497]
+
+[[recut]]
+figure = "_page_58_Figure_2"
+box = [83, 124, 831, 1283]
+
+[[recut]]
+figure = "_page_59_Figure_0"
+box = [51, 138, 864, 1339]
+
+[[recut]]
+figure = "_page_60_Figure_2"
+box = [89, 125, 841, 915]
+
+[[recut]]
+figure = "_page_60_Figure_5"
+box = [92, 1073, 829, 1286]
+
+[[recut]]
+figure = "_page_61_Figure_0"
+box = [53, 134, 866, 1334]
+
+[[recut]]
+figure = "_page_62_Figure_2"
+box = [86, 126, 830, 532]
+
+[[recut]]
+figure = "_page_63_Figure_3"
+box = [87, 275, 844, 1058]
+
+[[recut]]
+figure = "_page_68_Figure_6"
+box = [119, 406, 796, 538]
+
+[[recut]]
+figure = "_page_69_Picture_4"
+box = [269, 450, 659, 653]
+
+[[recut]]
+figure = "_page_70_Figure_4"
+box = [92, 211, 830, 1260]
+
+[[recut]]
+figure = "_page_72_Figure_4"
+box = [90, 546, 829, 1291]
+
+[[recut]]
+figure = "_page_78_Figure_4"
+box = [67, 263, 856, 1314]
+
+[[recut]]
+figure = "_page_79_Figure_1"
+box = [82, 140, 838, 1302]
+
+[[recut]]
+figure = "_page_82_Picture_1"
+box = [107, 195, 813, 390]
+
+[[recut]]
+figure = "_page_82_Picture_5"
+box = [95, 835, 828, 1052]
+
+[[recut]]
+figure = "_page_83_Figure_9"
+box = [94, 1005, 829, 1074]
+
+[[recut]]
+figure = "_page_83_Picture_12"
+box = [90, 1202, 833, 1292]
+
+[[recut]]
+figure = "_page_85_Picture_6"
+box = [98, 713, 825, 916]
+
+[[recut]]
+figure = "_page_94_Picture_5"
+box = [89, 610, 834, 1032]
+
+[[recut]]
+figure = "_page_95_Picture_7"
+box = [85, 1098, 831, 1287]
+
+[[recut]]
+figure = "_page_96_Picture_3"
+box = [83, 230, 840, 663]
+
+[[recut]]
+figure = "_page_98_Figure_5"
+box = [55, 690, 860, 1308]
+
+[[recut]]
+figure = "_page_99_Figure_0"
+box = [51, 140, 872, 1337]
+
+[[recut]]
+figure = "_page_100_Figure_1"
+box = [76, 123, 843, 523]
+
+[[recut]]
+figure = "_page_101_Figure_1"
+box = [80, 125, 836, 551]
+
+[[recut]]
+figure = "_page_102_Figure_1"
+box = [82, 123, 841, 680]
+
+[[recut]]
+figure = "_page_102_Figure_1b"
+box = [82, 725, 841, 1262]
+new = true   # the lower half of Figure_1, with the sentence between them now in the text
+
+[[recut]]
+figure = "_page_105_Picture_7"
+box = [143, 637, 776, 736]
+
+[[recut]]
+figure = "_page_105_Picture_14"
+box = [355, 1174, 582, 1234]
+
+[[recut]]
+figure = "_page_106_Picture_9"
+box = [88, 876, 835, 966]
+
+[[recut]]
+figure = "_page_107_Figure_3"
+box = [94, 440, 829, 826]
+
+[[recut]]
+figure = "_page_107_Figure_4"
+box = [90, 908, 826, 1291]
+
+[[recut]]
+figure = "_page_108_Figure_2"
+box = [81, 127, 842, 1300]
+
+[[recut]]
+figure = "_page_113_Figure_1"
+box = [88, 120, 835, 1289]
+
+[[recut]]
+figure = "_page_114_Figure_2"
+box = [79, 123, 841, 578]
+
+[[recut]]
+figure = "_page_114_Figure_5"
+box = [84, 839, 839, 1298]
+
+[[recut]]
+figure = "_page_115_Figure_1"
+box = [85, 124, 838, 1289]
+
+[[recut]]
+figure = "_page_116_Figure_7"
+box = [85, 884, 845, 1306]
+
+# without the printer's signature ("B 2", "C 2") at the foot of the page
+[[recut]]
+figure = "_page_22_Figure_10"
+box = [69, 1062, 847, 1267]
+
+[[recut]]
+figure = "_page_38_Figure_11"
+box = [86, 1116, 833, 1262]

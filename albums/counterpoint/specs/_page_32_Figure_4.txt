@@ -1,0 +1,82 @@
+title: page 32 Figure 4
+footnote: Note values halved: the print has 2/1.
+key: 0
+meter: 2/2
+clefs: G2 F4
+gap: d: written in halved note values: the print has 2/1
+gap: a: the extra third part is printed as black heads without stems; each lasts as long as the note of the C. F.
+gap: a: brackets mark the imitations: above the bass from bar 1 to the first note of bar 3, above the treble from the last note of bar 5 to the first of bar 7 and from the second of bar 7 to bar 9; in the second example above the treble from its bar 1 to the first note of its bar 3, above the bass from the second note of its bar 3 to the first of its bar 5
+# crops: _page_32_Figure_4
+
+m1 short=1/2
+s1: r/2 a4
+s1v2: r/2 c4
+s2: r/2 +"C. F." a3
+m2
+s1: e4 a4
+s1v2: b3 a3
+s2: "6" g3 "6" f3
+m3
+s1: g#4 b4
+s1v2: e4 f4
+s2: "♯" e3 "6" d3
+m4
+s1: a4 d5
+s1v2: e4 g#4
+s2: "6" c3 "♯6" b2
+m5
+s1: c5 a4
+s1v2: a4 e4
+s2: a2 "6" c3
+m6
+s1: g4 f4
+s1v2: d4 a3
+s2: "6" b2 d3
+m7
+s1: e4 a4
+s1v2: g#3 a3
+s2: "♯" e3 "6" c3
+m8
+s1: f#4 g#4
+s1v2: a3 d4
+s2: "♯" d3 "♯6" b2
+m9 short=1/2 ||
+s1: a4 r
+s1v2: c4 r
+s2: a2 r
+m10 short=1/2
+s1: r +"C. F." a4
+s1v2: r c4
+s2: r a2
+m11
+s1: g4 f4
+s1v2: e4 d4
+s2: c3 d3
+m12
+s1: e4 c4
+s1v2: b3 c4
+s2: "♯" e3 a3
+m13
+s1: e4 d4
+s1v2: b3 a3
+s2: "6" g3 "6" f3
+m14
+s1: e4 g#4
+s1v2: g#3 b3
+s2: "♯" e3 "♯6" b2
+m15
+s1: a4 b4
+s1v2: e4 d4
+s2: "6" c3 "♯6" b2
+m16
+s1: c5 a4
+s1v2: c4 e4
+s2: a2 a3
+m17
+s1: d5 b4
+s1v2: d4 e4
+s2: "6" f#3 "6" g#3
+m18 short=1/2 ||
+s1: a4 r
+s1v2: c4 r
+s2: a3 r

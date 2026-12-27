@@ -1,0 +1,20 @@
+title: page 100 Figure 5
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# goes on in _page_101_Figure_1
+# crops: _page_100_Figure_5
+
+m1
+s1: r/2 c5~
+s1v2: R
+s2: c3/1
+m2
+s1: c5/4 b4/8 a4 b4/4 d5
+s1v2: r/2 d4~
+s2: g3
+m3
+s1: g4/2. c5/4
+s1v2: d4/4 c4/8 b3 c4/4 e4
+s2: e3

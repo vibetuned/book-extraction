@@ -1,0 +1,25 @@
+title: page 53 Figure 12
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_53_Figure_12
+
+m1
+s1: b4/1
+s2: d3/4 "good" e3 d3 d4
+m2 ||
+s1: c5
+s2: c4 s s/2
+m3
+s1: b4
+s2: d3/4 e3 "bad" f3 g3
+m4 ||
+s1: c5
+s2: a3 s s/2
+m5
+s1: b4
+s2: d3/4 e3 "good" f3 g3
+m6 ||
+s1: c5
+s2: e3 s s/2

@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>224</title>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef meter.count="4" meter.unit="4" keysig="2f" xml:id="bt-dn13eznn">
+            <staffGrp xml:id="bt-cn9ro7kf" symbol="brace" bar.thru="true">
+              <staffDef n="1" lines="5" clef.shape="G" clef.line="2" xml:id="bt-id6rnous"/>
+              <staffDef n="2" lines="5" xml:id="bt-66r4wcky" clef.shape="F" clef.line="4"/>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="0" xml:id="bt-7w4agpwq" metcon="false">
+              <staff n="1" xml:id="bt-61zb2dvu">
+                <layer n="1" xml:id="bt-94tiu1jj">
+                  <note xml:id="bt-f64uhx5g" dur="2" pname="d" oct="5"/>
+                </layer>
+                <layer n="2" xml:id="bt-vbsclnkb">
+                  <note xml:id="bt-esqcep63" dur="2" pname="f" oct="4"/>
+                </layer>
+              </staff>
+              <staff n="2" xml:id="bt-4ixtyjam">
+                <layer n="1" xml:id="bt-dewe0wnj">
+                  <note xml:id="bt-43kimxgy" dur="2" pname="b" oct="3" accid.ges="f"/>
+                </layer>
+                <layer n="2" xml:id="bt-b5qffx09">
+                  <note xml:id="bt-gt8d71d3" dur="2" pname="b" oct="2" accid.ges="f"/>
+                </layer>
+              </staff>
+            </measure>
+            <measure n="1" xml:id="bt-h58zz00a">
+              <staff n="1" xml:id="bt-fdpw3gv8">
+                <layer n="1" xml:id="bt-rpuv2y0e">
+                  <note xml:id="bt-wbndf392" dur="1" pname="c" oct="5"/>
+                </layer>
+                <layer n="2" xml:id="bt-r6pird2n">
+                  <note xml:id="bt-7n0k1jh4" dur="2" pname="g" oct="4"/>
+                  <note xml:id="bt-ug7l0pev" dur="2" pname="e" oct="4" accid.ges="f"/>
+                </layer>
+              </staff>
+              <staff n="2" xml:id="bt-dh8if9my">
+                <layer n="1" xml:id="bt-0895442s">
+                  <note xml:id="bt-sxrsow1w" dur="2" pname="g" oct="3"/>
+                  <note xml:id="bt-8irs3wy0" dur="2" pname="a" oct="3"/>
+                </layer>
+                <layer n="2" xml:id="bt-dz6tjsb8">
+                  <note xml:id="bt-1kp4bsx1" dur="2" pname="e" oct="3" accid.ges="f"/>
+                  <note xml:id="bt-wjtyzpxh" dur="2" pname="f" oct="3"/>
+                </layer>
+              </staff>
+              <dir xml:id="bt-flb925jp" staff="2" startid="#bt-1kp4bsx1" place="below">II6</dir>
+              <dir xml:id="bt-r5ncws01" staff="2" startid="#bt-wjtyzpxh" place="below">7</dir>
+            </measure>
+            <measure n="2" xml:id="bt-3rl19g6e" metcon="false" right="dbl">
+              <staff n="1" xml:id="bt-v3azki3q">
+                <layer n="1" xml:id="bt-omm4b33d">
+                  <note xml:id="bt-u83vnhn9" dur="2" pname="b" oct="4" accid.ges="f"/>
+                </layer>
+                <layer n="2" xml:id="bt-7xb7o9nz">
+                  <note xml:id="bt-02utodgz" dur="2" pname="d" oct="4"/>
+                </layer>
+              </staff>
+              <staff n="2" xml:id="bt-y4ukgsp5">
+                <layer n="1" xml:id="bt-fwhq6vpc">
+                  <note xml:id="bt-qjjk7ya1" dur="2" pname="f" oct="3"/>
+                </layer>
+                <layer n="2" xml:id="bt-aasqrzxm">
+                  <note xml:id="bt-h6n9iyjs" dur="2" pname="b" oct="2" accid.ges="f"/>
+                </layer>
+              </staff>
+            </measure>
+            <measure n="2" xml:id="bt-4zuhgsbj" metcon="false">
+              <staff n="1" xml:id="bt-bbu8lqkb">
+                <layer n="1" xml:id="bt-ebq1sy99">
+                  <note xml:id="bt-wiubjonq" dur="2" pname="d" oct="5"/>
+                </layer>
+                <layer n="2" xml:id="bt-dvawgpzx">
+                  <note xml:id="bt-zxytrjcn" dur="2" pname="g" oct="4"/>
+                </layer>
+              </staff>
+              <staff n="2" xml:id="bt-hbpopf4m">
+                <layer n="1" xml:id="bt-asamknl8">
+                  <note xml:id="bt-d9j132e0" dur="2" pname="b" oct="3" accid.ges="f"/>
+                </layer>
+                <layer n="2" xml:id="bt-z1tisusw">
+                  <note xml:id="bt-9z245kwr" dur="2" pname="g" oct="3"/>
+                </layer>
+              </staff>
+            </measure>
+            <measure n="3" xml:id="bt-gnrss3tb">
+              <staff n="1" xml:id="bt-3pjgn79y">
+                <layer n="1" xml:id="bt-7f4tl6h7">
+                  <note xml:id="bt-q0e1yi5b" dur="2" pname="c" oct="5"/>
+                  <note xml:id="bt-44snpycp" dur="2" pname="c" oct="5"/>
+                </layer>
+                <layer n="2" xml:id="bt-4dyt1mtq">
+                  <note xml:id="bt-1c6cwp7a" dur="2" pname="g" oct="4"/>
+                  <note xml:id="bt-75wtwhgc" dur="2" pname="e" oct="4" accid.ges="f"/>
+                </layer>
+              </staff>
+              <staff n="2" xml:id="bt-1axjjqac">
+                <layer n="1" xml:id="bt-3zbd3d4b">
+                  <note xml:id="bt-c6vk7mfz" dur="2" pname="b" oct="3" accid.ges="f"/>
+                  <note xml:id="bt-xaqo2n7d" dur="2" pname="a" oct="3"/>
+                </layer>
+                <layer n="2" xml:id="bt-55xfr48n">
+                  <note xml:id="bt-go2s1i7y" dur="2" pname="e" oct="3" accid.ges="f"/>
+                  <note xml:id="bt-0bgx8th0" dur="2" pname="f" oct="3"/>
+                </layer>
+              </staff>
+              <dir xml:id="bt-rto00r0x" staff="2" startid="#bt-go2s1i7y" place="below">5/6</dir>
+              <dir xml:id="bt-hts1floz" staff="2" startid="#bt-0bgx8th0" place="below">7</dir>
+            </measure>
+            <measure n="4" xml:id="bt-xf7u3j5z" right="dbl">
+              <staff n="1" xml:id="bt-iyain4gy">
+                <layer n="1" xml:id="bt-yanw1wh9">
+                  <chord xml:id="bt-1zfzloqm" dur="1">
+                    <note xml:id="bt-lhep3hrr" pname="d" oct="4"/>
+                    <note xml:id="bt-mlsvz6qv" pname="b" oct="4" accid.ges="f"/>
+                  </chord>
+                </layer>
+              </staff>
+              <staff n="2" xml:id="bt-qnk7x4pi">
+                <layer n="1" xml:id="bt-6chwxxxy">
+                  <chord xml:id="bt-93pp0xkr" dur="1">
+                    <note xml:id="bt-0uuc1v0g" pname="b" oct="2" accid.ges="f"/>
+                    <note xml:id="bt-tziodq4v" pname="f" oct="3"/>
+                  </chord>
+                </layer>
+              </staff>
+            </measure>
+            <measure n="5" xml:id="bt-qtv4szka" metcon="false">
+              <staff n="1" xml:id="bt-c8040mqg">
+                <layer n="1" xml:id="bt-icj3c9tp">
+                  <chord xml:id="bt-a6cuos3k" dur="2">
+                    <note xml:id="bt-idqy6b23" pname="g" oct="4"/>
+                    <note xml:id="bt-zdymf7a7" pname="b" oct="4" accid.ges="f"/>
+                    <note xml:id="bt-cvx70bsq" pname="d" oct="5"/>
+                  </chord>
+                </layer>
+              </staff>
+              <staff n="2" xml:id="bt-bhw13l2z">
+                <layer n="1" xml:id="bt-a5eabbbu">
+                  <note xml:id="bt-fx7l9xsf" dur="2" pname="g" oct="3"/>
+                </layer>
+              </staff>
+            </measure>
+            <measure n="6" xml:id="bt-lfwbz5x7">
+              <staff n="1" xml:id="bt-4qdn6oqh">
+                <layer n="1" xml:id="bt-4re7dyvw">
+                  <chord xml:id="bt-slg1bgvu" dur="2">
+                    <note xml:id="bt-0r5gqkfh" pname="g" oct="4"/>
+                    <note xml:id="bt-d553ydo7" pname="b" oct="4" accid.ges="f"/>
+                    <note xml:id="bt-l43m2lbx" pname="c" oct="5"/>
+                  </chord>
+                  <chord xml:id="bt-s6ps712v" dur="2">
+                    <note xml:id="bt-l0571awx" pname="e" oct="4" accid="f"/>
+                    <note xml:id="bt-x40vntzy" pname="a" oct="4"/>
+                    <note xml:id="bt-k63nhzgp" pname="c" oct="5"/>
+                  </chord>
+                </layer>
+              </staff>
+              <staff n="2" xml:id="bt-t9loxg3y">
+                <layer n="1" xml:id="bt-w5p574u7">
+                  <note xml:id="bt-06uflski" dur="2" pname="e" oct="3" accid="n"/>
+                  <note xml:id="bt-2m5a0oa4" dur="2" pname="f" oct="3"/>
+                </layer>
+              </staff>
+            </measure>
+            <measure n="7" xml:id="bt-zj1ol6lj" right="dbl">
+              <staff n="1" xml:id="bt-zdsp17eo">
+                <layer n="1" xml:id="bt-dxiwsqtn">
+                  <chord xml:id="bt-qryzmpo3" dur="1">
+                    <note xml:id="bt-obe05bwf" pname="d" oct="4"/>
+                    <note xml:id="bt-7b55rpii" pname="f" oct="4"/>
+                    <note xml:id="bt-mhr2usg7" pname="b" oct="4" accid.ges="f"/>
+                  </chord>
+                </layer>
+              </staff>
+              <staff n="2" xml:id="bt-v03233j0">
+                <layer n="1" xml:id="bt-s3zh8pky">
+                  <note xml:id="bt-szl3xn5d" dur="1" pname="b" oct="2" accid.ges="f"/>
+                </layer>
+              </staff>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

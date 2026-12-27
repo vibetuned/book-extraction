@@ -1,0 +1,43 @@
+title: page 23 Figure 1
+key: 3f
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_23_Figure_1
+
+m1
+s1: c5/1
+s2: c3/1
+m2
+s1: bb4
+s2: "6" d3
+m3
+s1: ab4
+s2: f3
+m4 ||
+s1: g4
+s2: "♮" g3
+m5
+s1: eb4
+s2: c3
+m6
+s1: g4
+s2: "6" bb2
+m7
+s1: f4
+s2: "6" ab2
+m8 ?{e: a double barline in the lower staff only; the upper has a single one} ||
+s1: g4
+s2: "♮" g2
+m9
+s1: eb4
+s2: c3
+m10
+s1: f4
+s2: bb2
+m11
+s1: c5
+s2: "6" ab2
+m12 ||
+s1: bn4
+s2: "♮" g2

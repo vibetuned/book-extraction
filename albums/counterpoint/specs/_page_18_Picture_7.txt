@@ -1,0 +1,16 @@
+title: page 18 Picture 7
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_18_Picture_7
+
+m1
+s1: a4/1
+s1v2: f4/1
+m2
+s1: d5
+s1v2: f#4
+m3 ||
+s1: b4
+s1v2: g4

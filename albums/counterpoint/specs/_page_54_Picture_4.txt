@@ -1,0 +1,23 @@
+title: page 54 Picture 4
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_54_Picture_4
+
+m1
+s1: e5/1
+s1v2: g4/1
+s2: c3/4 g3 "correct" c4 b3
+m2 ||
+s1: f5
+s1v2: f4
+s2: a3 s s/2
+m3
+s1: c5\dline(x
+s1v2: e4
+s2: c3/4 "4" g3\dline)x c4 "incorrect" b3
+m4 ||
+s1: c5
+s1v2: f4
+s2: a3 s s/2

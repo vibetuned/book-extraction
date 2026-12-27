@@ -1,0 +1,59 @@
+title: page 112 Figure 3
+key: 1s
+meter: 2/2
+clefs: G2 F4
+# goes on in _page_113_Figure_1
+# crops: _page_112_Figure_3
+
+m1 short=1/2
+s1: r/2 g4
+s1v2: r/2 r
+s2: r/2 r
+m2
+s1: g4 f#4
+s1v2: r/4 g3 d4 c4
+s2: R
+m3
+s1: g4 g4
+s1v2: b3 g3 g4/2~
+s2: r/4 b2 e3 d3
+m4
+s1: a4 a4
+s1v2: g4 f#4/4 e4/8 f#4
+s2: c3 a2 d3/2
+m5
+s1: +"TALLIS'S CANON." b4^breath g4
+s1v2: g4/4 f#4 e4 d4
+s2: g2/2. b2/4
+m6
+s1: c5 c5
+s1v2: e4 d4 e4 f#4
+s2: a2 b2 c3 d3
+m7
+s1: b4 b4
+s1v2: g4/2 e4/4 d4
+s2: e3 f#3 g3/2~
+m8
+s1: a4 a4
+s1v2: c4 a3 d4 c4
+s2: g3 f#3/4 e3/8 f#3
+m9
+s1: g4^breath d5
+s1v2: b3 d4 g4 f#4
+s2: g3/2 r
+m10
+s1: c5 a4
+s1v2: e4/2 f#4
+s2: r/4 a3 d4 c4
+m11
+s1: b4 b4
+s1v2: g4/2. d4/4
+s2: b3 a3 g3 b3
+m12
+s1: a4 a4
+s1v2: e4/2 d4/4 c4
+s2: c4 c3 d3/2
+m13
+s1: g4^breath d4
+s1v2: b3/2 d4^tieout
+s2: g2 b2/4 a2/8 b2

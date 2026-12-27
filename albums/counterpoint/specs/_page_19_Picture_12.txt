@@ -1,0 +1,15 @@
+title: page 19 Picture 12
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_19_Picture_12
+
+m1
+s1: e4/1
+m2
+s1: "poor" g4
+m3
+s1: c5
+m4 ||
+s1: f5

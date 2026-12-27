@@ -1,0 +1,31 @@
+title: page 39 Figure 14
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_39_Figure_14
+
+m1
+s1: b4/1
+s1v2: g4/2 "good" d4
+m2 ||
+s1: c5
+s1v2: e4 s
+m3
+s1: b4
+s1v2: g4 "weak" d4
+m4 ||
+s1: c5
+s1v2: a4 s
+m5
+s1: c5
+s1v2: a4 "good" e4
+m6 ||
+s1: d5
+s1v2: d4 s
+m7
+s1: c5
+s1v2: a4 "weak" e4
+m8 ||
+s1: d5
+s1v2: b4 s

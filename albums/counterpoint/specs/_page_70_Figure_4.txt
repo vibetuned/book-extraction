@@ -1,0 +1,113 @@
+title: page 70 Figure 4
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+gap: a: the extra third part is printed as black heads without stems; each lasts as long as the note of the C. F.
+# the third example goes on in the next figure, _page_71_…
+# crops: _page_70_Figure_4
+
+m1
+s1: r/2 c5~
+s1v2: c4/1
+s2: +"C. F." c3/1
+m2
+s1: c5 b4~
+s1v2: f4
+s2: d3
+m3
+s1: b4 c5~
+s1v2: g4
+s2: e3
+m4
+s1: c5 a4~
+s1v2: f4
+s2: f3
+m5
+s1: a4 f5~
+s1v2: a4
+s2: d3
+m6
+s1: f5 e5~
+s1v2: c5
+s2: a3
+m7
+s1: e5 d5~
+s1v2: a4
+s2: f3
+m8
+s1: d5 c5~
+s1v2: e4
+s2: a3
+m9
+s1: c5 b4
+s1v2: f4
+s2: d3
+m10 ||
+s1: c5/1
+s1v2: e4
+s2: c3
+m11
+s1: r/2 a4~
+s1v2: a3/1
+s2: +"C. F." a2/1
+m12
+s1: a4 g4~
+s1v2: e4
+s2: c3
+m13
+s1: g4 f4~
+s1v2: a3
+s2: d3
+m14
+s1: f4 e4~
+s1v2: g#3
+s2: e3
+m15
+s1: e4 e5~
+s1v2: a3
+s2: c3
+m16
+s1: e5 d5~
+s1v2: b3
+s2: d3
+m17
+s1: d5 c5~
+s1v2: a3
+s2: a2
+m18
+s1: c5 b4~
+s1v2: d4
+s2: b2
+m19
+s1: b4 a4~
+s1v2: e4
+s2: c3
+m20
+s1: a4 g#4
+s1v2: d4
+s2: b2
+m21 ||
+s1: a4/1
+s1v2: c4
+s2: a2
+m22
+s1: +"C. F." c5/1
+s1v2: c4/1
+s2: r/2 c4~
+m23
+s1: g4
+s1v2: d4
+s2: c4 b3~
+m24
+s1: c5
+s1v2: c4
+s2: b3 a3~
+m25
+s1: d5
+s1v2: b3
+s2: a3 g3~
+m26
+s1: a4
+s1v2: d4
+s2: g3 f3^tieout

@@ -1,0 +1,77 @@
+title: page 30 Figure 6
+footnote: Note values halved: the print has 2/1.
+key: 0
+meter: 2/2
+clefs: G2 F4
+gap: d: written in halved note values: the print has 2/1
+gap: a: the extra third part is printed as black heads without stems; each lasts as long as the note of the C. F.
+# crops: _page_30_Figure_6
+
+m1
+s1: c5/2 b4
+s1v2: e4/2 f4
+s2: +"C. F." c3/2 "6" d3
+m2
+s1: c5 a4
+s1v2: g4 c4
+s2: "6" e3 f3
+m3
+s1: d5 c5
+s1v2: f4 e4
+s2: d3 a3
+m4
+s1: b4 d5
+s1v2: g4 a4
+s2: g3 "6" f3
+m5
+s1: g5 g4
+s1v2: g4 e4
+s2: "6" e3 c4
+m6
+s1: a4 c5
+s1v2: f4 g4
+s2: f3 "6" e3
+m7
+s1: d5 b4
+s1v2: a4 f4
+s2: "6" f3 "6" d3
+m8 ||
+s1: c5/1
+s1v2: e4/1
+s2: c3/1
+m9 key=1s short=1/2
+s1: r/2 +"C. F." g4
+s1v2: r/2 b3
+s2: r/2 g2
+m10
+s1: f#4 g4
+s1v2: c4 d4
+s2: "6" a2 "6" b2
+m11
+s1: e4 g4
+s1v2: g3 d4
+s2: c3 "6" b2
+m12
+s1: c5 a4
+s1v2: e4 c4
+s2: a2 a3
+m13
+s1: d5 b4
+s1v2: d4 d4
+s2: "6" f#3 g3
+m14
+s1: c5 e5
+s1v2: c4 g4
+s2: "6" e3 c3
+m15
+s1: d5 b4
+s1v2: g4 d4
+s2: "6" b2 g3
+m16
+s1: c5 a4
+s1v2: c4 d4
+s2: "6" e3 "6" f#3
+m17 short=1/2 ||
+s1: g4 r
+s1v2: b3 r
+s2: g3 r

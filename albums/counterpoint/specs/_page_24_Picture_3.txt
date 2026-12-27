@@ -1,0 +1,19 @@
+title: page 24 Picture 3
+key: 3f
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_24_Picture_3
+
+m1
+s1: bn4/1
+s1v2: g4/1
+m2
+s1: c5
+s1v2: eb4
+m3 ?{a: a bracket above this bar and the next, with the words in it}
+s1: +"E♭ major" bb4
+s1v2: d4
+m4
+s1: g4
+s1v2: eb4

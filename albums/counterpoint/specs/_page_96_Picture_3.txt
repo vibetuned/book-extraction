@@ -1,0 +1,38 @@
+title: page 96 Picture 3
+key: 0
+meter: 2/2
+clefs: G2 F4
+# crops: _page_96_Picture_3
+
+m1
+s1: r/2 c5~
+s1v2: c4/1
+s2: c3/2 e3
+m2
+s1: c5 b4
+s1v2: d4
+s2: f3 g3
+m3
+s1: c5 f5~
+s1v2: c4
+s2: a3 a2
+m4
+s1: f5 e5~
+s1v2: g4
+s2: b2 c3
+m5
+s1: e5 d5~
+s1v2: f4
+s2: d3 f3
+m6
+s1: d5 c5~
+s1v2: e4
+s2: g3 a3
+m7
+s1: c5 b4
+s1v2: d4
+s2: f3 g3
+m8 ||
+s1: c5/1
+s1v2: c4
+s2: c3/1

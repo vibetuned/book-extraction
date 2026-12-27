@@ -1,0 +1,17 @@
+title: page 97 Picture 5
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_97_Picture_5
+
+m1 short=1/2
+s1: r/2 g4(
+m2
+s1: c5/2. b4/4
+m3
+s1: a4/2) a4(
+m4
+s1: d5/2. c5/4
+m5 short=1/2 ||
+s1: b4/2) r

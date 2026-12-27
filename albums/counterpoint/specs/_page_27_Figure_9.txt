@@ -1,0 +1,44 @@
+title: page 27 Figure 9
+footnote: Note values halved: the print has 2/1.
+key: 0
+meter: 2/2
+clefs: G2
+gap: d: written in halved note values: the print has 2/1
+# crops: _page_27_Figure_9
+
+m1
+s1: +"–" c5/2 +"∪" b4
+s1v2: c4/2 d4
+m2
+s1: +"–" c5 a4
+s1v2: e4 f4
+m3
+s1: b4 g#4
+s1v2: d4 "good" e4
+m4
+s1: a4 c5
+s1v2: a3 a4
+m5
+s1: d5 b4
+s1v2: f4 d4
+m6 ||
+s1: c5/1
+s1v2: c4/1
+m7 short=1/2
+s1: r/2 +"∪" c5
+s1v2: r/2 c4
+m8
+s1: +"–" b4 +"∪" c5
+s1v2: d4 e4
+m9
+s1: a4 b4
+s1v2: f4 d4
+m10 ?{a: a bracket above, with the word in it, from the second note of this bar to the first of the next}
+s1: g#4 +"weak" a4
+s1v2: e4 a3
+m11
+s1: c5 d5
+s1v2: a4 f4
+m12 ||
+s1: b4 c5
+s1v2: d4 c4

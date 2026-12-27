@@ -1,0 +1,13 @@
+title: page 66 Picture 8
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_66_Picture_8
+
+m1 ||
+s1: b4/2^tiein a4
+s1v2: f4/1
+m2 ||
+s1: f5/1
+s1v2: b4/2^tiein a4

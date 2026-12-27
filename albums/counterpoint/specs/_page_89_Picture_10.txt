@@ -1,0 +1,19 @@
+title: page 89 Picture 10
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_89_Picture_10
+
+m1 ||
+s1: g4/4 "good" a4/8 b4 c5/4 s
+s1v2: c4/1
+s2: "6" e3/4 "5/3" f3 e3 s
+m2 ||
+s1: b4 "weak" c5/8 d5 e5/4 s
+s1v2: g4
+s2: g3 a3 g3 s
+m3 ||
+s1: f4/1
+s1v2: a3/4 "bad" b3/8 c4 d4/4 s
+s2: f3 g3 f3 s

@@ -1,0 +1,19 @@
+title: page 21 Figure 7
+key: 3f
+meter: 4/2
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_21_Figure_7
+
+m1 ||
+s1: "Ia" <c4 eb4 g4>/1 "Ib" <eb4 g4 c5>
+m2 short=1/1 ||
+s1: "IIb" <f4 ab4 d5> r
+m3 ||
+s1: "IVa" <f4 ab4 c5> "IVb" <ab4 c5 f5>
+m4 ||
+s1: "Va" <g4 bn4 d5> "Vb" <bn4 d5 g5>
+m5 ||
+s1: "VIa" <ab4 c5 eb5> "VIb" <c5 eb5 ab5>
+m6 short=1/1 ||
+s1: "VIIb" <d4 f4 bn4> r

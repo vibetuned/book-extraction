@@ -1,0 +1,13 @@
+title: page 57 Figure 3
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_57_Figure_3
+
+m1 ?{a: a bracket over both bars, with the words in it}
+s1: +"à éviter, si possible" <f4 a4 d5>/1
+s2: f3/1
+m2 ||
+s1: <d4 a4 d5>/1
+s2: f#3/1

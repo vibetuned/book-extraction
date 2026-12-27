@@ -1,0 +1,16 @@
+title: page 76 Figure 3
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_76_Figure_3
+
+m1 ||
+s1: e5/4 "bad" c5 d5 c5
+s1v2: c4/1
+m2 ||
+s1: b4 "bad" d5 c5 d5/8 e5
+s1v2: g4
+m3 ||
+s1: b4/4 "-/-" d5 "6/3 / good" e5 "-/-" d5
+s1v2: "5/3" g4

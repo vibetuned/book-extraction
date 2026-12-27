@@ -1,0 +1,172 @@
+# Boundary table for Gehrkens — Music Notation and Terminology
+# (Project Gutenberg #19499, HTML version — keeps media links the EPUB drops). Line numbers refer to
+# work/gehrkens/gehrkens-clean.md produced by epub_to_md.py. Structure came
+# straight from the EPUB nav TOC; the only decisions were skipping the
+# Project Gutenberg boilerplate at both ends and keeping FOOTNOTES as a file
+# (the chapters reference them).
+
+source = "books/pg19499-h/pg19499-images.html"
+src = "work/gehrkens/gehrkens-clean.md"
+out = "output/gehrkens"
+img_src = "work/gehrkens/images"
+media_src = "work/gehrkens/media"
+
+[[chapters]]
+start = 1
+skip = true
+note = "Project Gutenberg header boilerplate"
+
+[[chapters]]
+start = 48
+file = "00-title.md"
+
+[[chapters]]
+start = 64
+file = "01-preface.md"
+title = "Preface"
+
+[[chapters]]
+start = 145
+file = "02-contents.md"
+title = "Contents"
+
+[[chapters]]
+start = 418
+file = "03-ch01-principles-of-correct-notation.md"
+title = "Chapter I — Some Principles of Correct Notation"
+
+[[chapters]]
+start = 549
+file = "04-ch02-symbols-of-music-defined.md"
+title = "Chapter II — Symbols of Music Defined"
+
+[[chapters]]
+start = 652
+file = "05-ch03-symbols-of-music-defined-continued.md"
+title = "Chapter III — Symbols of Music Defined (Continued)"
+
+[[chapters]]
+start = 806
+file = "06-ch04-abbreviations-signs.md"
+title = "Chapter IV — Abbreviations, Signs, Etc."
+
+[[chapters]]
+start = 949
+file = "07-ch05-abbreviations-signs-continued.md"
+title = "Chapter V — Abbreviations, Signs, Etc. (Continued)"
+
+[[chapters]]
+start = 1163
+file = "08-ch06-embellishments.md"
+title = "Chapter VI — Embellishments"
+
+[[chapters]]
+start = 1355
+file = "09-ch07-scales.md"
+title = "Chapter VII — Scales"
+
+[[chapters]]
+start = 1515
+file = "10-ch08-scales-continued.md"
+title = "Chapter VIII — Scales (Continued)"
+
+[[chapters]]
+start = 1780
+file = "11-ch09-auxiliary-words-and-endings.md"
+title = "Chapter IX — Auxiliary Words and Endings"
+
+[[chapters]]
+start = 1893
+file = "12-ch10-measure.md"
+title = "Chapter X — Measure"
+
+[[chapters]]
+start = 2034
+file = "13-ch11-tempo.md"
+title = "Chapter XI — Tempo"
+
+[[chapters]]
+start = 2171
+file = "14-ch12-tempo-continued.md"
+title = "Chapter XII — Tempo (Continued)"
+
+[[chapters]]
+start = 2407
+file = "15-ch13-dynamics.md"
+title = "Chapter XIII — Dynamics"
+
+[[chapters]]
+start = 2715
+file = "16-ch14-forms-and-styles.md"
+title = "Chapter XIV — Terms Relating to Forms and Styles"
+
+[[chapters]]
+start = 2877
+file = "17-ch15-forms-and-styles-continued.md"
+title = "Chapter XV — Terms Relating to Forms and Styles (Continued)"
+
+[[chapters]]
+start = 3237
+file = "18-ch16-vocal-music.md"
+title = "Chapter XVI — Terms Relating to Vocal Music"
+
+[[chapters]]
+start = 3490
+file = "19-ch17-rhythm-melody-harmony-intervals.md"
+title = "Chapter XVII — Rhythm, Melody, Harmony and Intervals"
+
+[[chapters]]
+start = 3703
+file = "20-ch18-chords-cadences.md"
+title = "Chapter XVIII — Chords, Cadences, Etc."
+
+[[chapters]]
+start = 3943
+file = "21-ch19-miscellaneous-terms.md"
+title = "Chapter XIX — Miscellaneous Terms"
+
+[[chapters]]
+start = 4166
+file = "22-ch20-miscellaneous-terms-continued.md"
+title = "Chapter XX — Miscellaneous Terms (Continued)"
+
+[[chapters]]
+start = 4355
+file = "23-appendix-a-history-of-music-notation.md"
+title = "Appendix A — The History of Music Notation"
+
+[[chapters]]
+start = 4667
+file = "24-appendix-b-musical-instruments.md"
+title = "Appendix B — Musical Instruments"
+
+[[chapters]]
+start = 5099
+file = "25-appendix-c-acoustics.md"
+title = "Appendix C — Acoustics"
+
+[[chapters]]
+start = 5372
+file = "26-appendix-d-terminology-reform.md"
+title = "Appendix D — Terminology Reform"
+
+[[chapters]]
+start = 5811
+file = "27-appendix-e-beethoven-sonata.md"
+title = "Appendix E — Sonata Op. 31, No. 3 by Beethoven"
+
+[[chapters]]
+start = 5869
+file = "28-index.md"
+title = "Index"
+
+[[chapters]]
+start = 7484
+end = 7799
+file = "29-footnotes.md"
+title = "Footnotes"
+
+[[chapters]]
+start = 7800
+skip = true
+note = "Project Gutenberg license boilerplate"

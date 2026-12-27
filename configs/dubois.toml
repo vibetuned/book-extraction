@@ -1,0 +1,150 @@
+# Boundary table for Dubois — Traité d'harmonie théorique et pratique
+# (IMSLP442472). Line numbers refer to work/dubois/dubois-clean.md.
+# Built by comparing the OCR'd headings (grep -nE '^#' ...) against the
+# book's TABLE (scans p. 7-10). Quirks found on the way:
+#   - the "CINQUIÈME PARTIE" heading was dropped by OCR (its part starts
+#     directly with the subtitle at line 4072)
+#   - partie headers + "Exposé général" blocks are folded into the first
+#     chapter file of each partie
+#   - files are named NN-pPcC-slug.md (partie/chapitre) so they sort in
+#     reading order
+
+source = "books/IMSLP442472-PMLP719905-Dubois_harmonie.pdf"
+src = "work/dubois/dubois-clean.md"
+out = "output/dubois"
+img_src = "work/dubois/marker/IMSLP442472-PMLP719905-Dubois_harmonie"
+
+[heading_fixes]
+# OCR misreads inside headings
+"PONDAMENTAL" = "FONDAMENTAL"
+"41º ET 13º" = "11º ET 13º"
+"41º ET DE 43º" = "11º ET DE 13º"
+
+[[chapters]]
+start = 1
+file = "00-titre.md"
+
+[[chapters]]
+start = 25
+file = "01-preface.md"
+title = "Préface"
+
+[[chapters]]
+start = 57
+file = "02-table.md"
+title = "Table"
+
+[[chapters]]
+start = 220
+file = "03-introduction-notions-preliminaires.md"
+title = "Introduction — Notions préliminaires"
+
+[[chapters]]
+start = 349
+file = "04-p1c1-formation-et-etat-des-accords.md"
+title = "Première Partie : Harmonie consonante · Chapitre Ier — Formation et état des accords"
+
+[[chapters]]
+start = 821
+file = "05-p1c2-modification-des-accords-renversements.md"
+title = "Chapitre II — Modification des accords. Renversements. Changements de position"
+
+[[chapters]]
+start = 1086
+file = "06-p1c3-harmonisation-des-chants-donnes.md"
+title = "Chapitre III — Harmonisation des chants donnés. Influence des différents degrés. Règles sur l'enchaînement des accords appartenant à une gamme unique"
+
+[[chapters]]
+start = 1202
+file = "07-p1c4-cadences.md"
+title = "Chapitre IV — Cadences"
+
+[[chapters]]
+start = 1359
+file = "08-p1c5-modulations.md"
+title = "Chapitre V — Modulations"
+
+[[chapters]]
+start = 1786
+file = "09-p1c6-marches-harmoniques.md"
+title = "Chapitre VI — Marches harmoniques"
+
+[[chapters]]
+start = 1904
+file = "10-p2c1-harmonie-dissonante-naturelle-1.md"
+title = "Deuxième Partie : Harmonie dissonante · Chapitre Ier — Harmonie dissonante naturelle (1re section)"
+
+[[chapters]]
+start = 2353
+file = "11-p2c2-harmonie-dissonante-naturelle-2.md"
+title = "Chapitre II — Harmonie dissonante naturelle (2e section) : accords de 9e majeure et mineure"
+
+[[chapters]]
+start = 2724
+file = "12-p2c3-harmonie-dissonante-artificielle.md"
+title = "Chapitre III — Harmonie dissonante artificielle"
+
+[[chapters]]
+start = 2951
+file = "13-p3c1-alterations-accords-alteres.md"
+title = "Troisième Partie : Altérations (notes étrangères à la tonalité) · Chapitre Ier — Altérations en général et accords altérés"
+
+[[chapters]]
+start = 3101
+file = "14-p3c2-alteration-ascendante-quinte.md"
+title = "Chapitre II — Altération ascendante de la quinte"
+
+[[chapters]]
+start = 3183
+file = "15-p3c3-alteration-descendante-quinte.md"
+title = "Chapitre III — Altération descendante de la quinte"
+
+[[chapters]]
+start = 3388
+file = "16-p4c1-retards.md"
+title = "Quatrième Partie : Retards. Pédales. · Chapitre Ier — Retards"
+
+[[chapters]]
+start = 3914
+file = "17-p4c2-pedales.md"
+title = "Chapitre II — Pédales"
+
+[[chapters]]
+start = 4072
+file = "18-p5c1-notes-de-passage.md"
+title = "Cinquième Partie : Notes essentiellement mélodiques, étrangères à l'harmonie · Chapitre Ier — Notes de passage"
+
+[[chapters]]
+start = 4262
+file = "19-p5c2-broderies.md"
+title = "Chapitre II — Broderies"
+
+[[chapters]]
+start = 4447
+file = "20-p5c3-anticipation.md"
+title = "Chapitre III — Anticipation"
+
+[[chapters]]
+start = 4473
+file = "21-p5c4-appoggiature.md"
+title = "Chapitre IV — Appoggiature"
+
+[[chapters]]
+start = 5046
+file = "22-p5c5-echappee.md"
+title = "Chapitre V — Échappée (et complément des chapitres précédents)"
+
+[[chapters]]
+start = 5149
+file = "23-appendice.md"
+title = "Appendice des chapitres précédents"
+
+[[chapters]]
+start = 5398
+file = "24-reflexions-tendances-modernistes.md"
+title = "Quelques réflexions à propos des tendances modernistes"
+
+[[chapters]]
+start = 5459
+file = "25-notes-supplementaires.md"
+title = "Notes supplémentaires — L'art d'accompagner une mélodie prédominante"

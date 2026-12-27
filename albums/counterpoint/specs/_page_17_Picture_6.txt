@@ -1,0 +1,13 @@
+title: page 17 Picture 6
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_17_Picture_6
+
+m1
+s1: +"C.F." c5/1
+s1v2: f4/1
+m2 ||
+s1: g4
+s1v2: e4

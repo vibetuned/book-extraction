@@ -1,0 +1,13 @@
+title: page 105 Picture 11
+key: 0
+meter: 3/2
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_105_Picture_11
+
+m1
+s1: d5/2 e5 "weak" d5
+s1v2: f4/1.
+m2 ||
+s1: c5 d5 c5
+s1v2: a4

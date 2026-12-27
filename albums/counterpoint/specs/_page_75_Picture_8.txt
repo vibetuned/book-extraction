@@ -1,0 +1,16 @@
+title: page 75 Picture 8
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_75_Picture_8
+
+m1 ||
+s1: c5/4^tiein b4/8 "faulty" c5 d5/2^tieout
+s1v2: g4/1
+m2 ||
+s1: c5/4^tiein "faulty" b4 a4 b4
+s1v2: d4
+m3 ||
+s1: c5^tiein "good" a4 b4 c5
+s1v2: g4

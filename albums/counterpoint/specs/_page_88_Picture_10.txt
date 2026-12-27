@@ -1,0 +1,17 @@
+title: page 88 Picture 10
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+gap: a: bar 2 is printed as directs (w-shaped marks): only the first pitch of the next bar, without a value
+gap: c: the staves end without a barline
+# crops: _page_88_Picture_10
+
+m1
+s1: g4/4 a4/8 b4 c5/2~
+s1v2: c4/1
+s2: e3/2. f3/8 e3
+m2
+s1: c5/1
+s1v2: f4
+s2: d3/1

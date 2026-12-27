@@ -1,0 +1,13 @@
+title: page 73 Picture 9
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_73_Picture_9
+
+m1
+s1: b4/4 a4 b4/2
+s1v2: d4/1
+m2 ||
+s1: c5/1
+s1v2: c4

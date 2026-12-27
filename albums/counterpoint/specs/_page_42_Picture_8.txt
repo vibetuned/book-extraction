@@ -1,0 +1,23 @@
+title: page 42 Picture 8
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_42_Picture_8
+
+m1
+s1: a4/2 b4
+s1v2: f4/1
+s2: "5 6" d3/1
+m2 ||
+s1: c5 s
+s1v2: e4
+s2: c3
+m3
+s1: b4/1
+s1v2: f4/2 d4
+s2: "6" d3
+m4 ||
+s1: c5
+s1v2: e4/1
+s2: c3

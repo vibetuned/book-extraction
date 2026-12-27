@@ -1,0 +1,39 @@
+title: page 96 Figure 6
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_96_Figure_6
+
+m1
+s1: r/4 g5 e5 d5
+s1v2: g4/1
+s2: R
+m2
+s1: c5/2. b4/8 c5
+s1v2: e4
+s2: r/4 c4 a3 g3
+m3
+s1: d5/4 s s/2
+s1v2: d4
+s2: f3/2 s
+m4 ||
+s1: s/1
+s1v2: c4
+s2: s/1
+m5
+s1: r/4 g4 a4 b4
+s1v2: "By inversion." g4
+s2: R
+m6
+s1: c5/1~
+s1v2: e4
+s2: r/4 c3 e3 f3
+m7
+s1: c5/2 s
+s1v2: d4
+s2: g3 s s/2
+m8 ||
+s1: s/1
+s1v2: c4
+s2: s/1

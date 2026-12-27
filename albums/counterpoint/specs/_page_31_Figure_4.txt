@@ -1,0 +1,45 @@
+title: page 31 Figure 4
+footnote: Note values halved: the print has 3/1 and 2/1.
+key: 2s
+meter: 3/2
+clefs: G2 F4
+gap: d: written in halved note values: the print has 3/1 and 2/1
+gap: a: the extra third part is printed as black heads without stems; each lasts as long as the note of the C. F.
+# crops: _page_31_Figure_4
+
+m1 short=1/2
+s1: r/1 b4/2
+s1v2: r/1 d4/2
+s2: r/1 +"C. F." b2/2
+m2
+s1: a#4 b4 g4
+s1v2: e4 f#4 b3
+s2: "♯6" c#3 "6" d3 e3
+m3
+s1: f#4 f#5 e5
+s1v2: a#3 b3 b3
+s2: "♯" f#3 "6" d3 e3
+m4
+s1: d5 b4 a#4
+s1v2: d4 d4 e4
+s2: b3 b2 "♯6" c#3
+m5 short=1/2 ||
+s1: b4 r/1
+s1v2: d4 r/1
+s2: b2 r/1
+m6 key=2f meter=2/2
+s1: +"C. F." g4/2 f#4
+s1v2: d4/2 d4
+s2: g2/2 "♯" d3
+m7
+s1: g4 a4
+s1v2: bb3 eb4
+s2: eb3 "6" c3
+m8
+s1: f#4 a4
+s1v2: d4 a3
+s2: d3 "6" c3
+m9
+s1: d5 c5
+s1v2: g3 a3
+s2: "6" bb2 "♯6" a2

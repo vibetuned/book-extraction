@@ -1,0 +1,15 @@
+title: page 93 Picture 9
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_93_Picture_9
+
+m1
+s1: s/2 c5~
+s1v2: s/2 f4
+s2: a3/1
+m2 ||
+s1: c5 b4
+s1v2: e4 d4
+s2: g3

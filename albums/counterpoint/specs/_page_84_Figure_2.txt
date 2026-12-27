@@ -1,0 +1,21 @@
+title: page 84 Figure 2
+key: 1f
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_84_Figure_2
+
+m1 ||
+s1: d4/1
+m2 ||
+s1: e4
+m3 ||
+s1: f4
+m4 ||
+s1: g4
+m5 ||
+s1: a4
+m6 ||
+s1: bb3
+m7 ||
+s1: c#4

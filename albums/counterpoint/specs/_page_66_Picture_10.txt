@@ -1,0 +1,13 @@
+title: page 66 Picture 10
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_66_Picture_10
+
+m1 ||
+s1: d5/2^tiein c5
+s1v2: "good" c4/1
+m2 ||
+s1: c5/1
+s1v2: "bad" d4/2^tiein c4

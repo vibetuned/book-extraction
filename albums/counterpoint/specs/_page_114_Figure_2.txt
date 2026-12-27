@@ -1,0 +1,44 @@
+title: page 114 Figure 2
+key: 2f
+meter: 2/2
+clefs: G2 F4
+gap: a: the print shows no time signature
+# the end of the last example in _page_113_Figure_1; its 2/2 is printed there
+# crops: _page_114_Figure_2
+
+m1
+s1: a4/2. f4/4
+s1v2: f4/2 c4
+s2: f3/4 en3 f3 a3
+m2
+s1: g4 f4 g4 a4
+s1v2: eb4 c4
+s2: c4/2. c3/4
+m3
+s1: bb4 g4 d5/2~
+s1v2: bb3/2.^breath g3/4
+s2: g3/2 g3
+m4
+s1: d5 d5
+s1v2: a3 g3 a3 bb3
+s2: f#3/2. d3/4
+m5
+s1: c5/2. a4/4
+s1v2: c4/2 g4/4 f4
+s2: eb3 d3 eb3 f3
+m6
+s1: bb4 a4 bb4 c5
+s1v2: d4/2 g4
+s2: g3/2 eb3~
+m7
+s1: a4/2 bb4~
+s1v2: f4/2. g4/8 f4
+s2: eb3 d3
+m8
+s1: bb4 a4
+s1v2: eb4/4 d4 c4 eb4
+s2: c3/1
+m9 ||
+s1: bb4/1
+s1v2: d4/1
+s2: bb2

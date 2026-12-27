@@ -1,0 +1,20 @@
+title: page 51 Picture 7
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+gap: a: a line below the first two crotchets of bar 1 and another below the last two, without figures
+# crops: _page_51_Picture_7
+
+m1
+s1: c5/1
+s1v2: c4/4 e4 f4 e4
+m2 ||
+s1: d5
+s1v2: d4 s s/2
+m3
+s1: c5/4 "-/-" f5 "6" d5 "-" e5
+s1v2: "5/3" f4/1
+m4 ||
+s1: d5 s s/2
+s1v2: "5/3" g4

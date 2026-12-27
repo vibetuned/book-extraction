@@ -1,0 +1,32 @@
+title: page 46 Figure 3
+key: 1s
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# three examples side by side, with the book's sentence running on between them
+# crops: _page_46_Figure_3
+
+m1
+s1: <f#4 d5>/1
+s2: +"SOL maj." <d3 a3>/1
+m2 ||
+s1: <g4 b4>/1
+s2: <e3 g3>/1
+m3
+s1: <g4 bb4>/1
+s2: +"SOL min." <eb3 g3>/1
+m4 ||
+s1: <f#4 d5>/1
+s2: <d3 a3>/1
+m5
+s1: <f#4 d5>/1
+s2: +"SOL maj." <b2 b3>/1
+m6 ||
+s1: <e4 c5>/1
+s2: <c3 g3>/1
+m7 key=2s ?{a: a bracket over this bar and the next, with "mauvais" in it}
+s1: +"mauvais" <d4 g4 b4>/1
+s2: +"RÉ maj." g3/1
+m8 ||
+s1: <f#4 a4 c#5>/1
+s2: f#3/1

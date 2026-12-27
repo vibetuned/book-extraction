@@ -1,0 +1,46 @@
+title: page 33 Figure 2
+footnote: Note values halved: the print has 2/1.
+key: 0
+meter: 2/2
+clefs: G2 F4
+gap: d: written in halved note values: the print has 2/1
+gap: a: the extra third part is printed as black heads without stems; each lasts as long as the note of the C. F.
+gap: a: brackets mark the imitation: above the treble from bar 1 to the end of bar 3, below the bass from its first note to the end of bar 4
+# crops: _page_33_Figure_2
+
+m1 short=1/2
+s1: r/2 +"C. F." g4
+s1v2: s/1
+s2: r/2 r
+m2
+s1: c4 d4
+s1v2: s/1
+s2: r g3
+m3
+s1: e4 d4
+s1v2: s/2 d5
+s2: c3 "6" d3
+m4
+s1: c4 f4
+s1v2: g4 a4
+s2: "6" e3 d3
+m5
+s1: d4 a4
+s1v2: b4 d5
+s2: g3 "6" f3
+m6
+s1: g4 b4
+s1v2: c5 f4
+s2: "6" e3 "6" d3
+m7
+s1: c5 g4
+s1v2: e4 d4
+s2: c3 "6" b2
+m8
+s1: f4 d4
+s1v2: c4 g4
+s2: "6" a2 "6" b2
+m9 short=1/2 ||
+s1: c4 r
+s1v2: e4 s
+s2: c3 r

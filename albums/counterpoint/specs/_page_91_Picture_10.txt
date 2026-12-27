@@ -1,0 +1,11 @@
+title: page 91 Picture 10
+key: 0
+meter: 3/4
+clefs: G2
+gap: a: the print shows no time signature
+gap: a: printed as note values without a staff, in two rows; written here on one line, the upper row on b4 and the lower on g4
+# crops: _page_91_Picture_10
+
+m1
+s1: b4/4 b4/8 b4 b4/4
+s1v2: g4/4 g4 g4

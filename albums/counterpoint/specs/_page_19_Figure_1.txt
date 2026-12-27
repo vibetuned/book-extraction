@@ -1,0 +1,28 @@
+title: page 19 Figure 1
+key: 0
+meter: 4/4
+clefs: G2 G2
+gap: a: the print shows no time signature
+# crops: _page_19_Figure_1
+
+m1
+s1: +"C.F." g4/1
+s2: e4/1
+m2
+s1: f4
+s2: a4
+m3
+s1: e4
+s2: c5
+m4
+s1: g4
+s2: "good" b4
+m5
+s1: c5
+s2: a4
+m6
+s1: d5
+s2: g4
+m7
+s1: c5
+s2: +"&c." e4

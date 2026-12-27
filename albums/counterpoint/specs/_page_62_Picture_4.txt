@@ -1,0 +1,93 @@
+title: page 62 Picture 4
+key: 0
+meter: 4/4
+clefs: F4
+gap: a: the print shows no time signature
+# crops: _page_62_Picture_4
+
+m1
+s1: c3/1
+m2
+s1: e3
+m3
+s1: f3
+m4
+s1: d3
+m5
+s1: g3
+m6
+s1: a3
+m7
+s1: f3
+m8
+s1: e3
+m9
+s1: d3
+m10 ||
+s1: c3
+m11 key=1f
+s1: c3/1
+m12
+s1: f3
+m13
+s1: d3
+m14
+s1: g3
+m15
+s1: e3
+m16
+s1: f3
+m17
+s1: bb3
+m18
+s1: a3
+m19
+s1: g3
+m20 ||
+s1: f3
+m21 key=0
+s1: a2/1
+m22
+s1: c3
+m23
+s1: d3
+m24
+s1: e3
+m25
+s1: f3
+m26
+s1: d3
+m27
+s1: e3
+m28
+s1: c3
+m29
+s1: d3
+m30
+s1: c3
+m31
+s1: b2
+m32 ||
+s1: a2
+m33 key=2s
+s1: b2/1
+m34
+s1: b3
+m35
+s1: a3
+m36
+s1: g3
+m37
+s1: f#3
+m38
+s1: d3
+m39
+s1: e3
+m40
+s1: c#3
+m41
+s1: d3
+m42
+s1: c#3
+m43 ||
+s1: b2

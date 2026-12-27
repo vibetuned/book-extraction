@@ -1,0 +1,21 @@
+title: page 51 Picture 5
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+gap: a: small brackets join the two notes that make the fifths: the C. F. with the second crotchet of the bar, and with the first of the next
+gap: c: the dash after the 6 is one line from the second to the fourth crotchet
+# crops: _page_51_Picture_5
+
+m1
+s1: f5/4 "-" e5 d5 c5
+s1v2: "6" a4/1
+m2 ||
+s1: d5 s s/2
+s1v2: g4
+m3
+s1: c5/1
+s1v2: "6" e4/4 "-" f4 e4 c4
+m4 ||
+s1: d5
+s1v2: g4 s s/2

@@ -1,0 +1,132 @@
+title: page 40 Figure 2
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_40_Figure_2
+
+m1
+s1: c5/2 a4
+s1v2: e4/2 d4
+s2: g3/2 f3
+s2v2: c3/2 "II C major. / VI F major." d3
+m2
+s1: bb4/2 g4
+s1v2: d4/2 c4
+s2: f3/2 e3
+s2v2: bb2/2 c3
+m3 ||
+s1: a4/1
+s1v2: c4/1
+s2: f3/1
+s2v2: f2/1
+m4 short=1/2
+s1: r/2 +"C major to D minor." e5
+s1v2: r/2 g4
+s2: r/2 c4
+s2v2: r/2 c3
+m5
+s1: d5/2 c#5
+s1v2: a4/2. g4/4
+s2: a3/2 e4
+s2v2: "IIb C major. / Ib D minor." f3/2 a3
+m6 short=1/2 ||
+s1: d5/2 r
+s1v2: f4/2 r
+s2: d4/2 r
+s2v2: d3/2 r
+m7 short=1/2
+s1: r/2 e5
+s1v2: r/2 g4
+s2: r/2 c4
+s2v2: r/2 c3
+m8
+s1: d5/2 bb4
+s1v2: a4/2 g4
+s2: a3/2 d4
+s2v2: "IIb C major. / Ib D minor." f3/2 g3
+m9
+s1: a4/2 c#5
+s1v2: f4/2 a4/4 g4
+s2: d4/2 e4
+s2v2: a3/2 a3
+m10 short=1/2 ||
+s1: d5/2 r
+s1v2: f4/2 r
+s2: d4/2 r
+s2v2: d3/2 r
+m11 short=1/2
+s1: r/2 +"A minor to C major." c5
+s1v2: r/2 a4
+s2: r/2 e4
+s2v2: r/2 a3
+m12
+s1: d5/2 b4
+s1v2: a4/2 g4/4 f4
+s2: d4/2 d4
+s2v2: "IVb A minor. / IIb C major." f3/2 g3
+m13 short=1/2 ||
+s1: c5/2 r
+s1v2: e4/2 r
+s2: c4/2 r
+s2v2: c3/2 r
+m14 short=1/2
+s1: r/2 +"A minor to E minor." a4
+s1v2: r/2 e4
+s2: r/2 c4
+s2v2: r/2 "I A minor. / IV E minor." a2
+m15
+s1: g4/2 f#4
+s1v2: e4/2 d#4
+s2: b3/2. a3/4
+s2v2: b2/1
+m16 ||
+s1: e4/1
+s1v2: e4/1
+s2: g3/1
+s2v2: e3/1
+m17 short=1/2
+s1: r/2 +"A minor to G major." a4
+s1v2: r/2 e4
+s2: r/2 c4
+s2v2: r/2 "I A minor. / II G major." a2
+m18
+s1: g4/2 f#4
+s1v2: d4/1
+s2: b3/2 a3
+s2v2: d3/1
+m19 ||
+s1: g4/1
+s1v2: d4/1
+s2: b3/1
+s2v2: g2/1
+m20
+s1: +"A minor to D minor." e5/2 d5
+s1v2: a4/2 a4
+s2: c4/2 d4
+s2v2: a3/2 "IVb A minor. / Ib D minor." f3
+m21
+s1: d5/2 c#5
+s1v2: g4/2 e4
+s2: bb3/2 a3
+s2v2: g3/2 a3
+m22 ||
+s1: d5/1
+s1v2: f4/1
+s2: a3/1
+s2v2: d3/1
+m23 short=1/2
+s1: r/2 +"A minor to F major." e4
+s1v2: r/2 c4
+s2: r/2 a3
+s2v2: r/2 a3
+m24
+s1: f4/2 bb4
+s1v2: d4/2 e4
+s2: a3/2 c4
+s2v2: "IV A minor. / VI F major." d3/2 c3
+m25 short=1/2 ||
+s1: a4/2 r
+s1v2: f4/2 r
+s2: c4/2 r
+s2v2: f3/2 r

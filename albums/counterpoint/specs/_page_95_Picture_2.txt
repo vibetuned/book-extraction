@@ -1,0 +1,19 @@
+title: page 95 Picture 2
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_95_Picture_2
+
+m1 ||
+s1: d5/2^tiein\line(a c5\line)a
+s1v2: e4/2\line(b c4\line)b
+s2: c3/1
+m2 short=1/2
+s1: r d5~
+s1v2: r f4
+s2: r/2 "both bad" d3
+m3 ||
+s1: d5 c5
+s1v2: e4/1
+s2: c3 e3

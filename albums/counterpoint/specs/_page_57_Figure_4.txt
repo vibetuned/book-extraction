@@ -1,0 +1,44 @@
+title: page 57 Figure 4
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# the second example goes on in _page_58_Figure_2
+# crops: _page_57_Figure_4
+
+m1
+s1: r/4 g4 c5 b4
+s2: +"C. F." c3/1
+m2
+s1: a4 g4 a4 c5
+s2: f3
+m3
+s1: d5 a4 d5 c5
+s2: d3
+m4
+s1: b4 a4 b4 d5
+s2: g3
+m5
+s1: g5 g4 c5 b4
+s2: "6" e3
+m6
+s1: a4 g4 a4 c5
+s2: f3
+m7
+s1: f4 g4 a4 b4
+s2: "6" d3
+m8 ||
+s1: c5/1
+s2: c3
+m9
+s1: r/4 a4 c5 d5
+s2: +"C. F." a3/1
+m10
+s1: e5 e4 b4 c5
+s2: "6" g3
+m11
+s1: d5 c5 b4 a4
+s2: "6" f3
+m12
+s1: g#4 e4 f#4 g#4
+s2: "♯" e3

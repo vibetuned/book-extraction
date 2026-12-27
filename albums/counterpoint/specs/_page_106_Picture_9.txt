@@ -1,0 +1,19 @@
+title: page 106 Picture 9
+key: 0
+meter: 3/2
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_106_Picture_9
+
+m1
+s1: s/2 s d5~
+s1v2: f4/1.
+m2 ||
+s1: d5 c5 g4^tieout
+s1v2: e4
+m3
+s1: s s d5~
+s1v2: f4
+m4 ||
+s1: d5 g4 c5^tieout
+s1v2: e4

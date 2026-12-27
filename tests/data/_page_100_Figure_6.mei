@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Kitson II fig p100-6</title>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef meter.count="2" meter.unit="2" keysig="0" xml:id="bt-jpybix3w" meter.sym="cut">
+            <staffGrp xml:id="bt-m54zse9p">
+              <staffDef n="1" lines="5" xml:id="bt-7fz33y88" clef.shape="F" clef.line="4"/>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1" xml:id="bt-jizqsp2j">
+              <staff n="1" xml:id="bt-q7aaltwq">
+                <layer n="1" xml:id="bt-y2iginmc">
+                  <note xml:id="bt-488jdd8u" dur="2" pname="c" oct="3"/>
+                  <note xml:id="bt-3lhim9s1" dur="2" pname="g" oct="2"/>
+                </layer>
+              </staff>
+              <dir xml:id="bt-9ka591ga" staff="1" startid="#bt-488jdd8u" place="below">5/3 4/2</dir>
+              <dir xml:id="bt-spoy2l3g" staff="1" startid="#bt-3lhim9s1" place="below">8/6/3 7/5/-</dir>
+            </measure>
+            <measure n="2" xml:id="bt-e37sts2x">
+              <staff n="1" xml:id="bt-9l4ugx1h">
+                <layer n="1" xml:id="bt-onaegps5">
+                  <note xml:id="bt-06iy4xz7" dur="2" pname="a" oct="2"/>
+                  <note xml:id="bt-o7ddepqh" dur="2" pname="d" oct="3"/>
+                </layer>
+              </staff>
+              <dir xml:id="bt-zm4d1k47" staff="1" startid="#bt-o7ddepqh" place="below">4 3</dir>
+            </measure>
+            <measure n="3" xml:id="bt-qubha8f3">
+              <staff n="1" xml:id="bt-2f7rdomz">
+                <layer n="1" xml:id="bt-75u8g5rr">
+                  <note xml:id="bt-rtq2ymot" dur="2" pname="f" oct="3"/>
+                  <note xml:id="bt-6wj0vu04" dur="4" pname="e" oct="3"/>
+                  <note xml:id="bt-t7j2di8h" dur="4" pname="c" oct="3"/>
+                </layer>
+              </staff>
+              <dir xml:id="bt-bkwfwoxg" staff="1" startid="#bt-rtq2ymot" place="below">7/4/2 6/-</dir>
+              <dir xml:id="bt-6lix659p" staff="1" startid="#bt-6wj0vu04" place="below">6</dir>
+              <dir xml:id="bt-i6n06fgy" staff="1" startid="#bt-t7j2di8h" place="below">6</dir>
+            </measure>
+            <measure n="4" xml:id="bt-0h6vlj5e">
+              <staff n="1" xml:id="bt-30vm20sh">
+                <layer n="1" xml:id="bt-040731us">
+                  <note xml:id="bt-qqemhmkw" dur="2" pname="d" oct="3"/>
+                  <note xml:id="bt-oxi35zkl" dur="2" pname="g" oct="2"/>
+                </layer>
+              </staff>
+              <dir xml:id="bt-bais5teq" staff="1" startid="#bt-oxi35zkl" place="below">6/4 5/3</dir>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

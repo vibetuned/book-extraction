@@ -1,0 +1,19 @@
+title: page 76 Figure 11
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_76_Figure_11
+
+m1 ||
+s1: r/2 c5
+s1v2: c4/1
+m2 ||
+s1: r c5^tieout
+s1v2: c4
+m3 ||
+s1: r/4 c5 e5 f5
+s1v2: c4
+m4 ||
+s1: r c5 e5 d5/8 e5
+s1v2: c4

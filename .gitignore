@@ -1,0 +1,20 @@
+# environments and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# the books, and everything made from them
+/books/
+/work/
+/output/
+
+# arrenger albums: only what a reader wrote is kept (specs/, skip.txt, notes/)
+/albums/*/crops/
+/albums/*/mei/
+/albums/*/proofs/
+/albums/*/readings/
+/albums/*/review-notes/
+
+# the scripts from before the package
+/legacy/

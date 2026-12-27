@@ -1,0 +1,24 @@
+title: page 91 Picture 2
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+gap: a: bars 2 and 4 are printed as directs (w-shaped marks): only the first pitch of the next bar, without a value
+# crops: _page_91_Picture_2
+
+m1
+s1: b4/4 c5 b4 a4/8 b4
+s1v2: g4/2. f4/4
+s2: g3/1
+m2 ||
+s1: c5/1
+s1v2: e4/1
+s2: a3
+m3
+s1: c5/4 b4 a4 b4/8 c5
+s1v2: e4
+s2: a3/2. g3/4
+m4 ||
+s1: d5/1
+s1v2: a4
+s2: f3/1

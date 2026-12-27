@@ -1,0 +1,28 @@
+title: page 82 Picture 5
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+gap: c: the staves end without a barline
+# crops: _page_82_Picture_5
+
+m1 ?{a: a small bracket joins the two upper parts on the third crotchet} ||
+s1: e5/4 g5 f5 e5
+s1v2: g4/2 c5
+s2: c3/1
+m2 ?{a: a bracket joins the upper part and the bass on the third crotchet} ||
+s1: a4 d5 c5 b4
+s1v2: d4/1
+s2: "6" f3/2 "5/4 -/3" g3
+m3 ?{a: a bracket joins the middle part and the bass on the third crotchet} ||
+s1: a4/1
+s1v2: f4/4 e4 d4 c4
+s2: "6" f3 "5/4 -/3" a3
+m4
+s1: b4/4 g4 a4 b4
+s1v2: d4/1
+s2: g3 g2
+m5
+s1: c5 s s/2
+s1v2: c4
+s2: a2 s

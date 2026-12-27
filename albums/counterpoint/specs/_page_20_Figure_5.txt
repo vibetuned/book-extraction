@@ -1,0 +1,47 @@
+title: page 20 Figure 5
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_20_Figure_5
+
+m1
+s1: b4/1
+m2
+s1: a4
+m3
+s1: g4
+m4
+s1: "weak" a4
+m5
+s1: b4
+m6
+s1: c5
+m7
+s1: d5
+m8 ||
+s1: c5
+m9
+s1: b4
+m10
+s1: g4
+m11
+s1: "weak" c5
+m12
+s1: e5
+m13
+s1: a4
+m14 ||
+s1: d5
+m15 ?{a: a bracket above this bar and the next two}
+s1: d5
+m16
+s1: c5
+m17
+s1: "weak" b4
+m18 ?{a: a bracket above this bar and the next two}
+s1: d5
+m19
+s1: c5
+m20 ||
+s1: b4

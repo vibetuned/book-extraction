@@ -1,0 +1,55 @@
+title: page 23 Figure 5
+key: 3f
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_23_Figure_5
+
+m1
+s1: g4/1
+s1v2: eb4/1
+m2
+s1: an4
+s1v2: "♮6" c4
+m3
+s1: bn4
+s1v2: "♮6" d4
+m4 ||
+s1: c5
+s1v2: "6" eb4
+m5
+s1: c5
+s1v2: "6" eb4
+m6
+s1: an4
+s1v2: "♮" f4
+m7
+s1: bn4
+s1v2: "♮6" d4
+m8 ||
+s1: c5
+s1v2: "6" eb4
+m9
+s1: c5
+s1v2: c4
+m10
+s1: an4
+s1v2: "♮5" d4
+m11
+s1: bn4
+s1v2: "♮" g4
+m12 ||
+s1: c5
+s1v2: "6" eb4
+m13
+s1: g5
+s1v2: g4
+m14
+s1: +"(1)" f5
+s1v2: "6" an4
+m15
+s1: g5
+s1v2: "6" bn4
+m16 ||
+s1: eb5
+s1v2: c5

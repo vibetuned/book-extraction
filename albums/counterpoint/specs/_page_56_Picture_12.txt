@@ -1,0 +1,22 @@
+title: page 56 Picture 12
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_56_Picture_12
+
+m1
+s1: g4/4 b4 d5 e5
+s1v2: b4/1
+s2: g3/1
+s2v2: s/1
+m2 ||
+s1: f5 s s/2
+s1v2: c5
+s2: "possible" a3
+s2v2: s
+m3 ||
+s1: d5/4 c5 b4\line)a d5
+s1v2: s
+s2: b3\line(a
+s2v2: "weak" g3

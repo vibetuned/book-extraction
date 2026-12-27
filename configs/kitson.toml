@@ -1,0 +1,116 @@
+# Boundary table for Kitson — Elementary Harmony, Part I (IMSLP513227).
+# Line numbers refer to work/kitson/kitson-clean.md. Built from
+# `grep -nE '^#{1,6} ' work/kitson/kitson-clean.md` compared against the
+# book's CONTENTS (scan pp. 9-10). Two traps found doing that:
+#   - the CONTENTS block itself contains a "#### CHAPTER X" heading
+#     (line 86) — it is part of the TOC, not a chapter start
+#   - the scan DUPLICATES printed pages ~82-97: chapters XI-XIII appear
+#     twice (lines 1311-1552 and 1553-1789). The second copy has cleaner
+#     OCR and leads into ch. XIV, so the first is skipped.
+
+source = "books/IMSLP513227-PMLP831792-Kitson_-_Elementary_Harmony_1.pdf"
+src = "work/kitson/kitson-clean.md"
+out = "output/kitson"
+img_src = "work/kitson/marker/IMSLP513227-PMLP831792-Kitson_-_Elementary_Harmony_1"
+
+[heading_fixes]
+"AUG-MENTED" = "AUGMENTED"
+
+[[chapters]]
+start = 1
+file = "00-title.md"
+
+[[chapters]]
+start = 48
+file = "01-preface.md"
+title = "Preface"
+
+[[chapters]]
+start = 62
+file = "02-contents.md"
+title = "Contents"
+
+[[chapters]]
+start = 104
+file = "03-ch01-ear-training-diatonic-major-scale.md"
+title = "Chapter I — Ear-training in the Diatonic Major Scale"
+
+[[chapters]]
+start = 230
+file = "04-ch02-primary-triads-major-root-position.md"
+title = "Chapter II — Primary Triads of the Major Key in Root Position"
+
+[[chapters]]
+start = 429
+file = "05-ch03-primary-triads-minor-root-position.md"
+title = "Chapter III — Primary Triads of the Minor Key in Root Position"
+
+[[chapters]]
+start = 501
+file = "06-ch04-iia-and-via.md"
+title = "Chapter IV — IIa and VIa in the Major Key; VIa in the Minor Key"
+
+[[chapters]]
+start = 680
+file = "07-ch05-first-inversions-major.md"
+title = "Chapter V — First Inversions of Triads in the Major Key"
+
+[[chapters]]
+start = 830
+file = "08-ch06-first-inversions-minor.md"
+title = "Chapter VI — Some First Inversions in the Minor Key"
+
+[[chapters]]
+start = 962
+file = "09-ch07-melodic-minor-scale.md"
+title = "Chapter VII — The Melodic Minor Scale"
+
+[[chapters]]
+start = 1003
+file = "10-ch08-unaccented-passing-notes-major.md"
+title = "Chapter VIII — Unaccented Diatonic Passing Notes: Major Keys"
+
+[[chapters]]
+start = 1111
+file = "11-ch09-unaccented-passing-notes-minor.md"
+title = "Chapter IX — Unaccented Diatonic Passing Notes: Minor Keys"
+
+[[chapters]]
+start = 1166
+file = "12-ch10-chord-of-the-six-four.md"
+title = "Chapter X — The Chord of the Six-four"
+
+[[chapters]]
+start = 1311
+skip = true
+note = "scan duplicates printed pages 82-97 (chapters XI-XIII twice)"
+
+[[chapters]]
+start = 1553
+file = "13-ch11-accented-passing-notes.md"
+title = "Chapter XI — Accented Passing Notes"
+
+[[chapters]]
+start = 1612
+file = "14-ch12-chord-of-the-dominant-seventh.md"
+title = "Chapter XII — The Chord of the Dominant Seventh"
+
+[[chapters]]
+start = 1730
+file = "15-ch13-diminished-and-augmented-triads.md"
+title = "Chapter XIII — Diminished Triads in Root Position: Augmented Triads in Root Position and First Inversion"
+
+[[chapters]]
+start = 1790
+file = "16-ch14-mediant-triad-major-key.md"
+title = "Chapter XIV — The Mediant Triad in the Major Key"
+
+[[chapters]]
+start = 1833
+file = "17-ch15-auxiliary-notes.md"
+title = "Chapter XV — Auxiliary Notes"
+
+[[chapters]]
+start = 1916
+file = "18-appendix.md"
+title = "Appendix"

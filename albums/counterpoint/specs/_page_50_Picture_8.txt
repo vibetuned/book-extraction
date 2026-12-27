@@ -1,0 +1,13 @@
+title: page 50 Picture 8
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_50_Picture_8
+
+m1
+s1: g5/1
+s1v2: "5/3" g4/4 "-/-" b4 "5/3" c5 "-/-" b4
+m2 ||
+s1: f5
+s1v2: "6" a4 s s/2

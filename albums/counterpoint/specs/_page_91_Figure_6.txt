@@ -1,0 +1,23 @@
+title: page 91 Figure 6
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_91_Figure_6
+
+m1
+s1: g5/1
+s1v2: g4/2. a4/8 b4
+s2: e3/4 d3 e3 f3
+m2 ||
+s1: g4
+s1v2: c5/2 s
+s2: e3/2 s
+m3
+s1: c5/2 f5/4 e5/8 d5
+s1v2: f4/1
+s2: a3/4 g3 a3 +"(a)" b3
+m4 ||
+s1: c5/2 s
+s1v2: e4
+s2: c4/2 s

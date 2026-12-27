@@ -1,0 +1,26 @@
+title: page 21 Figure 1
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+gap: a: the second voice is printed as black heads without stems: the notes that the two printed whole notes imply
+# crops: _page_21_Figure_1
+
+m1 ||
+s1: "5/3" <c4 e4>/1
+s1v2: g4/1
+m2 ||
+s1: "6/3" <c4 e4>
+s1v2: a4
+m3 ||
+s1: "5/3" <c4 g4>
+s1v2: e4
+m4 ||
+s1: "6/3" <c4 a4>
+s1v2: e4
+m5 ||
+s1: "5/3" <c4 c5>
+s1v2: <e4 g4>
+m6 ||
+s1: "6/3" <c4 c5>
+s1v2: <e4 a4>

@@ -1,0 +1,13 @@
+title: page 40 Picture 8
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_40_Picture_8
+
+m1
+s1: a4/2 "congested" g4
+s1v2: f4/1
+m2 ||
+s1: f4 s
+s1v2: d4

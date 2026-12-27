@@ -1,0 +1,14 @@
+title: page 50 Picture 10
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+gap: c: the staff ends without a barline
+# crops: _page_50_Picture_10
+
+m1
+s1: d5/4 c5 d5 e5
+s1v2: g4/1
+m2
+s1: c5 s s/2
+s1v2: a4

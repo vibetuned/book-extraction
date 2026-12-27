@@ -1,0 +1,31 @@
+title: page 22 Figure 10
+key: 3f
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_22_Figure_10
+
+m1
+s1: c5/1
+s2: c3/1
+m2
+s1: bb4
+s2: eb3
+m3
+s1: ab4
+s2: f3
+m4 ||
+s1: g4
+s2: "♮" g3
+m5
+s1: c5
+s2: "6" eb3
+m6
+s1: bb4
+s2: g3
+m7
+s1: ab4
+s2: "6" c4
+m8 ||
+s1: g4
+s2: "6" bn3

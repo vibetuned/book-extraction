@@ -1,0 +1,25 @@
+title: page 76 Figure 16
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_76_Figure_16
+
+m1
+s1: f4/4 g4 a4 b4
+s1v2: d4/1
+m2 ||
+s1: c5/1
+s1v2: c4
+m3
+s1: b4/4 a4 b4/2
+s1v2: d4
+m4 ||
+s1: c5/1
+s1v2: c4
+m5
+s1: d5
+s1v2: b4/2 g4/4 a4/8 b4
+m6 ||
+s1: c5
+s1v2: "&c." c5/1

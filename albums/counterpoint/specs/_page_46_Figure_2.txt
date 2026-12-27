@@ -1,0 +1,89 @@
+title: page 46 Figure 2
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# (d) goes on in _page_47_Figure_1
+# crops: _page_46_Figure_2
+
+m1
+s1: +"(b)" r/2 a4
+s2: a2/1
+m2
+s1: f#4 s
+s2: b2
+m3
+s1: a4 s
+s2: c3
+m4
+s1: d4 s
+s2: d3
+m5
+s1: c5 s
+s2: e3
+m6
+s1: a4 s
+s2: c3
+m7
+s1: f4 s
+s2: d3
+m8
+s1: e5 s
+s2: e3
+m9
+s1: c5 s
+s2: a2
+m10
+s1: a4 s
+s2: c3
+m11
+s1: f#4 s
+s2: b2
+m12 ||
+s1: a4/1
+s2: a2
+m13 key=2f
+s1: +"(c)" bb4/1
+s2: r/2 bb2
+m14
+s1: a4
+s2: f3 s
+m15
+s1: bb4
+s2: d3 s
+m16
+s1: d5
+s2: bb2 s
+m17
+s1: eb5
+s2: g3 s
+m18
+s1: d5
+s2: bb3 s
+m19
+s1: c5
+s2: c3 s
+m20
+s1: c5
+s2: f3 s
+m21 ||
+s1: bb4
+s2: bb3/1
+m22 key=3f
+s1: +"(d)" c5/1
+s2: r/2 c3
+m23
+s1: eb5
+s2: c4 s
+m24
+s1: f5
+s2: ab3 s
+m25
+s1: d5
+s2: g3 s
+m26
+s1: c5
+s2: eb3 s
+m27
+s1: bb4
+s2: bb2 s

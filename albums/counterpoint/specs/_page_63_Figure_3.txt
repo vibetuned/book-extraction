@@ -1,0 +1,97 @@
+title: page 63 Figure 3
+key: 1s
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_63_Figure_3
+
+m1
+s1: g4/1
+m2
+s1: f#4
+m3
+s1: g4
+m4
+s1: c5
+m5
+s1: d5
+m6
+s1: e5
+m7
+s1: c5
+m8
+s1: d5
+m9
+s1: b4
+m10
+s1: c5
+m11
+s1: b4
+m12
+s1: a4
+m13 ||
+s1: g4
+m14 key=2f
+s1: bb4/1
+m15
+s1: c5
+m16
+s1: d5
+m17
+s1: bb4
+m18
+s1: eb5
+m19
+s1: d5
+m20
+s1: g5
+m21
+s1: f5
+m22
+s1: eb5
+m23
+s1: c5
+m24 ||
+s1: bb4
+m25 key=3f
+s1: c5/1
+m26
+s1: bn4
+m27
+s1: c5
+m28
+s1: eb5
+m29
+s1: f5
+m30
+s1: g5
+m31
+s1: eb5
+m32
+s1: f5
+m33
+s1: eb5
+m34
+s1: d5
+m35 ||
+s1: c5
+m36
+s1: c5/1
+m37
+s1: bb4
+m38
+s1: ab4
+m39
+s1: g4
+m40
+s1: g5
+m41
+s1: f5
+m42
+s1: d5
+m43
+s1: eb5
+m44
+s1: d5
+m45 ||
+s1: c5

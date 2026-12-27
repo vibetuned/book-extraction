@@ -1,0 +1,15 @@
+title: page 100 Figure 6
+key: 0
+meter: ¢
+clefs: F4
+gap: a: figured bass is written as words: a stack top down with /, the next figures over the same note after a blank
+# crops: _page_100_Figure_6
+
+m1
+s1: "5/3 4/2" c3/2 "8/6/3 7/5/-" g2
+m2
+s1: a2/2 "4 3" d3
+m3
+s1: "7/4/2 6/-" f3/2 "6" e3/4 "6" c3
+m4
+s1: d3/2 "6/4 5/3" g2

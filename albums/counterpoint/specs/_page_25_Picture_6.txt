@@ -1,0 +1,37 @@
+title: page 25 Picture 6
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_25_Picture_6
+
+m1
+s1: e5/1
+s1v2: c4/1
+m2
+s1: d5
+s1v2: d4
+m3
+s1: b4
+s1v2: "weak" e4
+m4
+s1: e5
+s1v2: g4
+m5
+s1: +"&c." d5
+s1v2: d4
+m6
+s1: e5
+s1v2: c4
+m7
+s1: d5
+s1v2: "6" d4
+m8
+s1: c5
+s1v2: "6 / good" e4
+m9
+s1: b4
+s1v2: g4
+m10
+s1: d5
+s1v2: d4

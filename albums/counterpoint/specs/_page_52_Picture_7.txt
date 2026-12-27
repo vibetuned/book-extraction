@@ -1,0 +1,31 @@
+title: page 52 Picture 7
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_52_Picture_7
+
+m1 ||
+s1: g4/4 a4 +"1" b4 c5
+s1v2: <c4 e4>/1
+s1v3: s/2 "good" s
+m2 ||
+s1: a4 +"2" b4 "poor" c5 d5
+s1v2: <d4 f4>
+s1v3: s/1
+m3 ||
+s1: b4 +"3" c5 d5 e5
+s1v2: <e4 g4>
+s1v3: s/4 "poor" s s/2
+m4 ||
+s1: c5/4 d5 +"4" e5 f5
+s1v2: <f4 a4>/1
+s1v3: s/2 "good" s
+m5 ||
+s1: d5 +"5" e5 "good / (see note below)" f5 g5
+s1v2: <g4 b4>
+s1v3: s/1
+m6 ||
+s1: e5 +"6" f5 g5 a5
+s1v2: <a4 c5>
+s1v3: s/4 "poor" s s/2

@@ -1,0 +1,25 @@
+title: page 26 Figure 10
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_26_Figure_10
+
+m1
+s1: c5/1
+s1v2: c4/1
+m2
+s1: b4
+s1v2: "poor" e4
+m3 ||
+s1: d5
+s1v2: f4
+m4
+s1: c5
+s1v2: c4
+m5
+s1: g4
+s1v2: "6 / good" e4
+m6 ||
+s1: a4
+s1v2: f4

@@ -1,0 +1,71 @@
+# Boundary table for Gardner — Essentials of Music Theory: Elementary
+# (Project Gutenberg #65500, HTML version with media links). Line numbers
+# refer to work/gardner/gardner-clean.md. Chapter subjects come from the
+# book's CONTENTS table. The trailing "Can You Compose Music?" block is
+# publisher advertising — skipped along with the PG license; FOOTNOTES kept.
+
+source = "books/pg65500-h/pg65500-images.html"
+src = "work/gardner/gardner-clean.md"
+out = "output/gardner"
+img_src = "work/gardner/images"
+media_src = "work/gardner/media"
+
+[[chapters]]
+start = 1
+skip = true
+note = "Project Gutenberg header boilerplate"
+
+[[chapters]]
+start = 37
+file = "00-title.md"
+
+[[chapters]]
+start = 65
+file = "01-preface.md"
+title = "Preface"
+
+[[chapters]]
+start = 105
+file = "02-contents.md"
+title = "Contents"
+
+[[chapters]]
+start = 138
+file = "03-ch01-rhythm-note-values-time-signatures-tempo.md"
+title = "Chapter I — Rhythm: Note Values: Time Signatures: Tempo"
+
+[[chapters]]
+start = 409
+file = "04-ch02-theory-of-scales.md"
+title = "Chapter II — Theory of Scales (Major and Minor)"
+
+[[chapters]]
+start = 1219
+file = "05-ch03-intervals-and-chord-building.md"
+title = "Chapter III — Intervals and Chord Building"
+
+[[chapters]]
+start = 1675
+file = "06-ch04-epitomized-acoustics.md"
+title = "Chapter IV — Epitomized Acoustics"
+
+[[chapters]]
+start = 1831
+file = "07-ch05-ear-training.md"
+title = "Chapter V — Ear Training"
+
+[[chapters]]
+start = 2334
+skip = true
+note = "publisher advertising (Can You Compose Music?)"
+
+[[chapters]]
+start = 2391
+end = 2432
+file = "08-footnotes.md"
+title = "Footnotes"
+
+[[chapters]]
+start = 2433
+skip = true
+note = "Project Gutenberg license boilerplate"

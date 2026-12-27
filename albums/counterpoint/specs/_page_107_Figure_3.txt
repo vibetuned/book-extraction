@@ -1,0 +1,27 @@
+title: page 107 Figure 3
+key: 0
+meter: 3/2
+clefs: G2 F4
+# crops: _page_107_Figure_3
+
+m1
+s1: r/2 c5 b4
+s2: c3/1.
+m2
+s1: c5 g4 a4
+s2: c4
+m3
+s1: g4 g5 f5
+s2: b3
+m4
+s1: e5 d5 b4
+s2: g3
+m5
+s1: c5 g4 a4
+s2: e3
+m6
+s1: b4 a4 b4
+s2: d3
+m7 ||
+s1: c5/1.
+s2: c3

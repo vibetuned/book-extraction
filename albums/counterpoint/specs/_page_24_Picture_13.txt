@@ -1,0 +1,20 @@
+title: page 24 Picture 13
+key: 3f
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+gap: a: the second voice is printed as black heads without stems: the implied harmony
+# crops: _page_24_Picture_13
+
+m1
+s1: <d4 f5>/1
+s1v2: <ab4 c5>/1
+m2
+s1: <g4 eb5>
+s1v2: c5
+m3
+s1: <f4 d5>
+s1v2: bn4
+m4 ||
+s1: <eb4 g5>
+s1v2: c5

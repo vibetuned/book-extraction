@@ -1,0 +1,104 @@
+title: page 59 Figure 0
+key: 3f
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# the end of the last example in _page_58_Figure_2
+# crops: _page_59_Figure_0
+
+m1
+s1: f4/1
+s2: ab3/4 bb3 ab3 g3
+s1v2: s/1
+m2
+s1: c5
+s2: f3 ab3 f3 eb3
+s1v2: s
+m3
+s1: bn4
+s2: d3 eb3 d3 d4
+s1v2: s
+m4
+s1: c5
+s2: c4 bb3 ab3 g3
+s1v2: s
+m5
+s1: d5
+s2: f3 eb3 d3 c3
+s1v2: s
+m6
+s1: d4
+s2: bn2 d3 g3 f3
+s1v2: s
+m7
+s1: g4
+s2: eb3 f3 eb3 c3
+s1v2: s
+m8
+s1: d4
+s2: bn2 c3 an2 bn2
+s1v2: s
+m9 ||
+s1: c4
+s2: c3/1
+s1v2: s
+m10 key=2f
+s1: r/4 f5 eb5 d5
+s2: bb2/1
+s1v2: "C. F." f4/1
+m11
+s1: c5 bb4 g4 a4
+s2: c3
+s1v2: eb4
+m12
+s1: bb4 f4 bb4 a4
+s2: d3
+s1v2: f4
+m13
+s1: g4 f4 g4 bb4
+s2: eb3
+s1v2: bb3
+m14
+s1: c5 d5 c5 bb4
+s2: c3
+s1v2: eb4
+m15
+s1: a4 bb4 g4 a4
+s2: f3
+s1v2: c4
+m16 ||
+s1: bb4/1
+s2: bb2
+s1v2: bb3
+m17 key=0
+s1: r/4 c5 b4 a4
+s2: +"C. F." a2/1
+s1v2: e4/1
+m18
+s1: g#4 a4 b4 g#4
+s2: b2
+s1v2: d4
+m19
+s1: a4 b4 a4 e5
+s2: c3
+s1v2: e4
+m20
+s1: f5 e5 d5 c5
+s2: d3
+s1v2: a4
+m21
+s1: b4 c5 b4 e4
+s2: e3
+s1v2: g#4
+m22
+s1: e5 d5 c5 a4
+s2: c3
+s1v2: e4
+m23
+s1: g#4 a4 f#4 g#4
+s2: b2
+s1v2: d4
+m24 ||
+s1: a4/1
+s2: a2
+s1v2: c4

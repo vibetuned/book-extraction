@@ -1,0 +1,26 @@
+title: page 47 Figure 1
+key: 3f
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# the end of (d) in _page_46_Figure_2
+# crops: _page_47_Figure_1
+
+m1
+s1: g4/1
+s2: eb3/2 s
+m2
+s1: f4
+s2: ab3 s
+m3
+s1: eb4
+s2: c4 s
+m4
+s1: eb5
+s2: eb3 s
+m5
+s1: d5
+s2: g3 s
+m6 ||
+s1: c5
+s2: c4/1

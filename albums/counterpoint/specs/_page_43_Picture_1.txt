@@ -1,0 +1,15 @@
+title: page 43 Picture 1
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_43_Picture_1
+
+m1 ?{a: a small bracket joins the two parts of the upper staff on the first beat, here and in the next bar}
+s1: d5/2 b4
+s1v2: d4/1
+s2: g3/1
+m2 ||
+s1: c5/1
+s1v2: c4
+s2: c3

@@ -1,0 +1,28 @@
+title: page 41 Picture 10
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_41_Picture_10
+
+m1
+s1: e5/2 "good" f#5
+s1v2: a4/1
+m2 ||
+s1: g#5 s
+s1v2: e4
+m3
+s1: g#5 f#5
+s1v2: e4
+m4
+s1: e5 d5
+s1v2: "good" g#4
+m5 ||
+s1: c5 s
+s1v2: a4
+m6
+s1: g#5 "bad" f#5
+s1v2: e4
+m7 ||
+s1: e5 s
+s1v2: c4

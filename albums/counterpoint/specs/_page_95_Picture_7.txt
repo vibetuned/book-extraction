@@ -1,0 +1,23 @@
+title: page 95 Picture 7
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_95_Picture_7
+
+m1 ||
+s1: d5/2^tiein c5
+s1v2: s/1
+s2: +"(a)" e3/1
+m2 ||
+s1: c5^tiein b4
+s1v2: s
+s2: +"(b)" g3
+m3 ||
+s1: d5^tiein c5
+s1v2: s
+s2: +"(c)" a3
+m4 ||
+s1: c5^tiein b4
+s1v2: "(d)" d4
+s2: s

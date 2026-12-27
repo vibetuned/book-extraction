@@ -1,0 +1,28 @@
+title: page 107 Figure 4
+key: 2f
+meter: 3/2
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_107_Figure_4
+
+m1
+s1: bb4/1.
+s2: r/2 bb3 a3
+m2
+s1: d5
+s2: g3 f3 d3
+m3
+s1: c5
+s2: eb3 c3 bb2
+m4
+s1: f5
+s2: a2 g2 a2
+m5
+s1: d5
+s2: bb2 d3 eb3
+m6
+s1: c5
+s2: f3 g3 a3
+m7 ||
+s1: bb4
+s2: bb3/1.

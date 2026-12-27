@@ -1,0 +1,17 @@
+title: page 94 Picture 7
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_94_Picture_7
+
+m1 ||
+s1: d5/2^tiein c5
+s1v2: s/1
+s2: b3/2 c4
+s2v2: e3/1
+m2 ||
+s1: d5^tiein c5
+s1v2: g4/4 b4 c5 g4
+s2: e3/1
+s2v2: s

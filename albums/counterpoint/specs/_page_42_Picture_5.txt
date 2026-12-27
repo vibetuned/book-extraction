@@ -1,0 +1,15 @@
+title: page 42 Picture 5
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_42_Picture_5
+
+m1 ||
+s1: +"C. F." c5/1
+s1v2: c4/1
+s2: r/2 e3
+m2 ||
+s1: g4
+s1v2: r/2 e4
+s2: "C. F." c3/1

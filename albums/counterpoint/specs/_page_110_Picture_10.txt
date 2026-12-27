@@ -1,0 +1,19 @@
+title: page 110 Picture 10
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_110_Picture_10
+
+m1
+s1: c5/2. "good" c5/4
+s1v2: s/1
+m2 ||
+s1: d5/2 s
+s1v2: s
+m3 ||
+s1: c5/4 "bad" c5 d5 d5
+s1v2: s
+m4 ||
+s1: d5^tiein "good" c5 c5/2
+s1v2: e4

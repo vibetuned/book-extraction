@@ -1,0 +1,19 @@
+title: page 75 Picture 13
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_75_Picture_13
+
+m1 ||
+s1: e5/4 d5/8 "bad" c5 b4/4 a4
+s1v2: c4/1
+m2 ||
+s1: g4 "bad" a4 b4 c5/8 d5
+s1v2: c4
+m3 ||
+s1: g4/4 a4 "good" b4 c5
+s1v2: c4
+m4 ||
+s1: c5/2 "bad" d5/4 e5
+s1v2: c4

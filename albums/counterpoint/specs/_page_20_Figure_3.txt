@@ -1,0 +1,31 @@
+title: page 20 Figure 3
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_20_Figure_3
+
+m1
+s1: g4/1
+m2
+s1: d5
+m3
+s1: "possible" f5
+m4 ||
+s1: e5
+m5
+s1: g4
+m6
+s1: "poor" d5
+m7
+s1: f5
+m8 ||
+s1: g5
+m9
+s1: c4
+m10
+s1: "bad" g4
+m11
+s1: b4
+m12 ||
+s1: a4

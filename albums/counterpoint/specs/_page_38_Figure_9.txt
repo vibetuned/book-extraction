@@ -1,0 +1,39 @@
+title: page 38 Figure 9
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_38_Figure_9
+
+m1
+s1: <c5 e5>/1
+s1v2: c4/1
+s1v3: s/1
+m2 ||
+s1: <b4 d5>
+s1v2: d4
+s1v3: s
+m3
+s1: e5
+s1v2: c5\line(a
+s1v3: c4\line(b
+m4 ||
+s1: f5
+s1v2: d5\line)a
+s1v3: d4\line)b
+m5
+s1: <c5 e5>
+s1v2: a4
+s1v3: s
+m6 ||
+s1: <d5 g5>
+s1v2: g4
+s1v3: s
+m7
+s1: e5\line(c
+s1v2: a4\line(d
+s1v3: c5
+m8 ||
+s1: d5\line)c
+s1v2: g4\line)d
+s1v3: b4

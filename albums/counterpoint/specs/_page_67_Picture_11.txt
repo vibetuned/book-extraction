@@ -1,0 +1,19 @@
+title: page 67 Picture 11
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_67_Picture_11
+
+m1
+s1: r/2 c5\line)a~
+s1v2: c4/1\line(a
+m2 ||
+s1: c5 f5\line)b
+s1v2: f4\line(b
+m3
+s1: s g5\line)c~
+s1v2: c5\line(c
+m4 ||
+s1: g5 d5\line)d
+s1v2: g4\line(d

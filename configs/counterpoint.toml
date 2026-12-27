@@ -1,0 +1,79 @@
+# Boundary table for Kitson: Counterpoint for Beginners (Oxford University Press, 13th impression 1954).
+# Line numbers refer to work/counterpoint/counterpoint-clean.md after the corrections of
+# counterpoint-corrections.toml (a correction that adds or drops a line moves them), compared with the book's CONTENTS (scan p. 10):
+# introductory note and all 8 chapters present once.
+
+source = "books/169578-Counterpoint For Beginners.pdf"
+src = "work/counterpoint/counterpoint-clean.md"
+out = "output/counterpoint"
+img_src = "work/counterpoint/marker/169578-Counterpoint For Beginners"
+
+[[chapters]]
+start = 1
+skip = true
+note = "library card, pocket and date slip"
+
+[[chapters]]
+start = 29
+file = "00-title.md"
+
+[[chapters]]
+start = 46
+file = "01-preface.md"
+title = "Preface"
+
+[[chapters]]
+start = 59
+file = "02-contents.md"
+title = "Contents"
+
+[[chapters]]
+start = 73
+file = "03-introductory-note.md"
+title = "Introductory Note"
+
+[[chapters]]
+start = 97
+file = "04-ch01-first-species.md"
+title = "Chapter I — First Species"
+
+[[chapters]]
+start = 434
+file = "05-ch02-second-species.md"
+title = "Chapter II — Second Species"
+
+[[chapters]]
+start = 632
+file = "06-ch03-third-species.md"
+title = "Chapter III — Third Species"
+
+[[chapters]]
+start = 847
+file = "07-ch04-fourth-species.md"
+title = "Chapter IV — Fourth Species"
+
+[[chapters]]
+start = 990
+file = "08-ch05-fifth-species.md"
+title = "Chapter V — Fifth Species"
+
+[[chapters]]
+start = 1131
+file = "09-ch06-two-parts-in-fifth-species-against-the-canto-fermo.md"
+title = "Chapter VI — Two Parts in Fifth Species against the Canto Fermo"
+
+[[chapters]]
+start = 1463
+file = "10-ch07-counterpoint-in-triple-time.md"
+title = "Chapter VII — Counterpoint in Triple Time"
+
+[[chapters]]
+start = 1538
+end = 1603
+file = "11-ch08-applied-technique.md"
+title = "Chapter VIII — Applied Technique"
+
+[[chapters]]
+start = 1604
+skip = true
+note = "back cover of the library binding"

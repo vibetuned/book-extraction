@@ -1,0 +1,34 @@
+title: page 41 Picture 6
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_41_Picture_6
+
+m1
+s1: r/2 a4
+s1v2: a3/1
+m2
+s1: +"(1)" f#4 g#4
+s1v2: b3
+m3 ||
+s1: a4 s
+s1v2: c4
+m4
+s1: e5/1
+s1v2: r/2 a4
+m5
+s1: +"(2)" d5
+s1v2: f#4 g#4
+m6 ||
+s1: c5
+s1v2: a4 s
+m7
+s1: e5
+s1v2: r a4
+m8
+s1: +"(3)" d5
+s1v2: "6" f4 "-" g4
+m9 ||
+s1: c5
+s1v2: a4 s

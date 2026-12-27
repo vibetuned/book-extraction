@@ -1,0 +1,9 @@
+title: 278
+key: 0
+meter: 4/2
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_436_Picture_10
+
+m1
+s1: <c4 eb4 g4>/1 <c4 en4 gb4>

@@ -1,0 +1,39 @@
+title: page 19 Figure 10
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_19_Figure_10
+
+m1
+s1: d4/1
+m2
+s1: c4
+m3
+s1: c5
+m4 ||
+s1: "good" a4
+m5
+s1: f4
+m6
+s1: e4
+m7
+s1: c5
+m8 ||
+s1: a4
+m9
+s1: b3
+m10
+s1: c4
+m11
+s1: c5
+m12 ||
+s1: "bad" d5
+m13
+s1: d4
+m14
+s1: e4
+m15
+s1: c5
+m16 ||
+s1: d5

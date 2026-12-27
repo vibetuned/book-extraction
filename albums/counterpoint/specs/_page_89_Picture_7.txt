@@ -1,0 +1,15 @@
+title: page 89 Picture 7
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# crops: _page_89_Picture_7
+
+m1 ||
+s1: d5/4 e5/8 f5 g5/4 f5
+s1v2: b4/4 c5 "good" b4 d5
+s2: g3/1
+m2 ||
+s1: g4 a4/8 b4 c5/4 s
+s1v2: e4 "bad" f4 e4 s
+s2: "6" e3

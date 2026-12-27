@@ -1,0 +1,14 @@
+title: page 55 Picture 2
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+gap: c: the dashes after the figures 5 and 3 are two lines that reach to the end of bar 1
+# crops: _page_55_Picture_2
+
+m1
+s1: <g4 c5 e5>/1
+s2: "5/3" c4/4 "-/-" b3 a3 g3
+m2 ||
+s1: <a4 c5 f5>
+s2: f3 s s/2

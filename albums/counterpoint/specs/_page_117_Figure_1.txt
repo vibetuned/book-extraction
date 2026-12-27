@@ -1,0 +1,26 @@
+title: page 117 Figure 1
+key: 1s
+meter: 2/2
+clefs: G2
+# crops: _page_117_Figure_1
+
+m1 short=1/2
+s1: r/2 d4
+m2
+s1: g4/4 a4 b4 g4
+m3
+s1: a4/2. b4/4
+m4
+s1: c5 b4 c5 d5
+m5
+s1: b4/2 d5
+m6
+s1: e5/1
+m7
+s1: c5/4 b4 c5/2~
+m8
+s1: c5 b4
+m9
+s1: a4/1
+m10 ||
+s1: g4

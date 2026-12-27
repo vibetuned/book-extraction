@@ -1,0 +1,44 @@
+title: 49
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+gap: c: one chord to a bar; the print has a barline only where a double bar stands here
+# crops: _page_136_Picture_2
+
+m1
+s1: +"1." <c4 e4 a4>/1
+s2: "I" a2/1
+m2
+s1: <c4 e4 g4>/1
+s2: "III" c3/1
+m3
+s1: <a3 c4 f4>/1
+s2: "VI" f3/1
+m4
+s1: <a3 d4 f4>/1
+s2: "IV" d3/1
+m5
+s1: <b3 d4 f4>/1
+s2: "II" b2/1
+m6
+s1: <g#3 b3 e4>/1
+s2: "V 3♯" e3/1
+m7 ||
+s1: <a3 c4 e4>/1
+s2: "I" a2/1
+m8
+s1: +"2." <c4 e4 a4>/1
+s2: "I" a2/1
+m9
+s1: <d4 f#4 a4>/1
+s2: "IV 3♯" d3/1
+m10
+s1: <d4 f#4 b4>/1
+s2: "II" b2/1
+m11
+s1: <e4 g#4 b4>/1
+s2: "V" e3/1
+m12 ||
+s1: <e4 a4 c5>/1
+s2: "I" a2/1

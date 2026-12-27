@@ -1,0 +1,83 @@
+title: page 61 Figure 0
+key: 0
+meter: 4/4
+clefs: G2 F4
+gap: a: the print shows no time signature
+# the end of (a) in _page_60_Figure_5
+# crops: _page_61_Figure_0
+
+m1
+s1: b4/4 s s/2
+s2: g3/1
+m2
+s1: g5/4 s s/2
+s2: "6" e3
+m3
+s1: a4/4 s s/2
+s2: f3
+m4
+s1: f4/4 s s/2
+s2: "6" d3
+m5 ||
+s1: c5/1
+s2: c3
+m6 key=3f
+s1: +"(b)" r/4 c5 s/2
+s2: c3/1
+m7
+s1: bn4/4 s s/2
+s2: g3
+m8
+s1: c5/4 s s/2
+s2: "6" eb3
+m9
+s1: f4/4 s s/2
+s2: "6" f3
+m10
+s1: g5/4 s s/2
+s2: "6" eb3
+m11
+s1: f5/4 s s/2
+s2: "6" ab3
+m12
+s1: bn4/4 s s/2
+s2: g3
+m13
+s1: c5/4 s s/2
+s2: "6" eb3
+m14
+s1: f4/4 s s/2
+s2: "♮6" d3
+m15 ||
+s1: c5/1
+s2: c3
+m16 key=0
+s1: +"(c)" c5/1
+s2: r/4 c3 s/2
+m17
+s1: a4
+s2: f3/4 s s/2
+m18
+s1: d5
+s2: d3/4 s s/2
+m19
+s1: b4
+s2: g3/4 s s/2
+m20
+s1: g5
+s2: "6" e3/4 s s/2
+m21
+s1: g4
+s2: "6" b3/4 s s/2
+m22
+s1: c5
+s2: a3/4 s s/2
+m23
+s1: d5
+s2: d3/4 s s/2
+m24
+s1: d5
+s2: g3/4 s s/2
+m25 ||
+s1: c5
+s2: c4/1

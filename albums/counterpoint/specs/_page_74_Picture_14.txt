@@ -1,0 +1,13 @@
+title: page 74 Picture 14
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_74_Picture_14
+
+m1
+s1: s/2 d5~
+s1v2: g4/1
+m2 ||
+s1: d5 c5
+s1v2: e4

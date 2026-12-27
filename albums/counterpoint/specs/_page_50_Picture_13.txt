@@ -1,0 +1,13 @@
+title: page 50 Picture 13
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_50_Picture_13
+
+m1
+s1: e5/4 d5 b4 c5
+s1v2: g4/1
+m2 ||
+s1: d5 s s/2
+s1v2: f4

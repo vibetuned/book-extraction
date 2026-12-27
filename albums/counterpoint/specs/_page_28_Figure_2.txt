@@ -1,0 +1,23 @@
+title: page 28 Figure 2
+footnote: Note values halved: the print has 3/1.
+key: 0
+meter: 3/2
+clefs: G2
+gap: d: written in halved note values: the print has 3/1
+# crops: _page_28_Figure_2
+
+m1 short=1/2
+s1: r/1 c5/2
+s1v2: r/1 c4/2
+m2
+s1: b4 c5 a4
+s1v2: d4 e4 f4
+m3 ?{a: a bracket above, with the word in it, from the last note of this bar to the first of the next}
+s1: b4 g#4 +"weak" a4
+s1v2: d4 e4 a3
+m4
+s1: c5 d5 b4
+s1v2: a4 f4 d4
+m5 short=2/2 ||
+s1: c5/1 r/2
+s1v2: c4/1 r/2

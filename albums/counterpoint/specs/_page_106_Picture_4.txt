@@ -1,0 +1,12 @@
+title: page 106 Picture 4
+key: 0
+meter: 6/4
+clefs: G2
+# crops: _page_106_Picture_4
+
+m1
+s1: r/4 c5 d5 e5 d5 c5
+s1v2: c4/1.
+m2 ||
+s1: b4 a4 b4 e5 d5 b4
+s1v2: g4

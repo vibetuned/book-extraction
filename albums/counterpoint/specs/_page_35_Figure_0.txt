@@ -1,0 +1,85 @@
+title: page 35 Figure 0
+footnote: Note values halved: the print has 3/1 and 2/1.
+key: 1s
+meter: 3/2
+clefs: G2
+gap: d: written in halved note values: the print has 3/1 and 2/1
+gap: e: the scan cuts the page at the right edge: of the last barline of (3) and (4) only one line is left, written here as a double barline
+# crops: _page_35_Figure_0
+
+m1
+s1: +"(3)" g4/2 f#4 g4
+m2
+s1: a4 f#4 g4
+m3
+s1: d5 c5 a4
+m4 ||
+s1: g4/1.
+m5 key=3s short=2/2
+s1: r/2 +"(4)" e4 g#4
+m6
+s1: a4 b4 a4
+m7
+s1: g#4 b4 e5
+m8
+s1: d5 c#5 b4
+m9 short=1/2 ||
+s1: a4 r/1
+m10 key=0 meter=2/2 short=1/2
+s1: r/2 +"(5)" a4
+m11
+s1: g4 f4
+m12
+s1: e4 c5
+m13
+s1: b4 a4
+m14
+s1: g#4 e5
+m15
+s1: d5 e5
+m16
+s1: c5 e5
+m17
+s1: d5 b4
+m18 short=1/2 ||
+s1: a4 r
+m19 key=3f
+s1: +"(6)" c5/2 bn4
+m20
+s1: c5 eb5
+m21
+s1: d5 c5
+m22
+s1: bn4 d5
+m23
+s1: g4 g5
+m24
+s1: f5 d5
+m25 ||
+s1: c5/1
+m26 key=2s meter=3/2
+s1: +"(7)" b4/2 a4 g4
+m27
+s1: f#4 e4 f#4
+m28
+s1: d4 f#4 a4
+m29
+s1: f#4 e4 d4
+m30
+s1: g4 f#4 a#4
+m31
+s1: b4 d5 c#5
+m32 ||
+s1: b4/1.
+m33 key=0 short=1/2
+s1: r/1 +"(8)" e4/2
+m34
+s1: a4 b4 c5
+m35
+s1: b4 a4 g#4
+m36
+s1: a4 e5 d5
+m37
+s1: c5 d5 b4
+m38 short=2/2 ||
+s1: a4/1 r/2

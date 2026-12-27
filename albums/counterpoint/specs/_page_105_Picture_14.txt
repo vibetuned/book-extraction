@@ -1,0 +1,10 @@
+title: page 105 Picture 14
+key: 0
+meter: 3/2
+clefs: G2
+gap: a: the print shows no time signature
+gap: a: printed as note values without a staff; written on one line of the staff here
+# crops: _page_105_Picture_14
+
+m1
+s1: b4/4^>^stem+ b4^stem+ b4^>^stem+ b4^stem+ b4^>^stem+ b4^stem+

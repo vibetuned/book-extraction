@@ -1,0 +1,25 @@
+title: page 36 Picture 6
+key: 0
+meter: 4/4
+clefs: G2
+gap: a: the print shows no time signature
+# crops: _page_36_Picture_6
+
+m1
+s1: a4/2 b4
+s1v2: "C. F." d4/1
+m2 ||
+s1: c5/1
+s1v2: c4
+m3 key=3f
+s1: an4/2 bn4
+s1v2: "C. F." d4
+m4 ||
+s1: c5/1
+s1v2: c4
+m5 key=0 ?{e: the print does not take the three flats back; the example is in C major or C minor}
+s1: +"C. F." d5/1
+s1v2: g4/2 b4
+m6 ||
+s1: c5
+s1v2: c5/1
